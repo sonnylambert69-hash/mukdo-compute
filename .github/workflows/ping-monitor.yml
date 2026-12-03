@@ -1,0 +1,59 @@
+# Uptime monitor — hourly check of the project sites + mining proxy.
+#
+# Mukdo COMPUTE POWER build (owner-approved 2026-12-02). Ranked use #4
+# in the council debate (scheduled automation + ping monitors).
+# Read-only HTTP GETs; the job goes red when any site is DOWN.
+#
+# FREE-TIER MATH: 24 runs/day x ~1 min = ~720 min/month. Fits the
+# 2,000 free minutes/month on a private repo; negligible on public.
+# Results commit only when something changed (UP -> DOWN or reverse),
+# so the repo history stays quiet while everything is up.
+#
+# Deploy: copy into the same repo as dropped-domain-scan.yml:
+#   .github/workflows/ping-monitor.yml  (this file)
+#   scripts/ping_check.py
+
+name: Uptime monitor (hourly)
+
+on:
+  schedule:
+    - cron: "0 * * * *"   # hourly
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ping-monitor
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    name: Check sites
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ping all sites
+        id: ping
+        run: |
+          set +e
+          python3 scripts/ping_check.py \
+            --out results/ping/latest.json \
+            --previous results/ping/latest.json
+          echo "exit=$?" >> "$GITHUB_OUTPUT"
+      - name: Commit on change
+        run: |
+          git config user.name "mukdo-compute"
+          git config user.email "mukdo-compute@users.noreply.github.com"
+          git add results/ping/latest.json
+          git diff --cached --quiet || git commit -m "ping $(date -u +%Y-%m-%dT%H:%M:%SZ): $(python3 -c "import json; d=json.load(open('results/ping/latest.json')); print(f\"{d['up']} up, {d['down']} down\")")"
+          git push
+      - name: Fail the run if any site is DOWN
+        if: steps.ping.outputs.exit != '0'
+        run: |
+          echo "A site is DOWN — see results/ping/latest.json"
+          exit 1

@@ -1,0 +1,141 @@
+# Dropped-domain scan — parallelized on free GitHub Actions runners.
+#
+# Mukdo COMPUTE POWER build (owner-approved 2026-12-02). Ranked use #1
+# in the council debate cpu-power-where-it-helps-2026-12-02: the 6-hour
+# dropped-domain scan, run on matrix jobs instead of one sequential
+# script, so the same 400 names finish in ~2 minutes of wall time.
+#
+# FREE-TIER MATH (GitHub Actions, ubuntu-latest = 2 vCPU / 7 GB):
+# - fetch ~1 min + 4 shards x ~2 min + combine ~1 min = ~10 billed
+#   minutes per run. 4 runs/day = ~40 min/day = ~1,200 min/month.
+#   That fits the 2,000 free minutes/month even on a PRIVATE repo.
+# - Expanding to 4,000 names (the debate's proposal) is ~10x: ~100
+#   billed min/run = ~12,000 min/month — that ONLY fits a PUBLIC repo
+#   (unlimited free minutes). Keep this repo PUBLIC, or keep the
+#   candidate count at 400 on a private repo.
+# - No secrets needed. No card, no spend. Only public HTTP GETs
+#   (PendingDelete + Verisign RDAP + Cloudflare DoH). NEVER buys or
+#   registers a domain; the combine job writes results + a shortlist
+#   and commits them with the automatic GITHUB_TOKEN.
+# - Politeness is the bottleneck, not CPU: each shard sleeps 0.2 s
+#   between RDAP calls. Do not remove the sleep — hammering RDAP gets
+#   the runner's IP blocked.
+#
+# Deploy: copy this repo's files into a new PUBLIC GitHub repo as
+#   .github/workflows/dropped-domain-scan.yml  (this file)
+#   scripts/fetch_candidates.py, scripts/scan_shard.py,
+#   scripts/preprocess.py, scripts/combine_results.py
+# Then: nothing else. The schedule runs itself. Results land in
+# results/scan/ in the repo. The DOMAIN tab wiring (folding
+# domain-tab-snippet.html into the live tab) is a later step and is
+# NOT done by this workflow — it never touches the live site.
+
+name: Dropped domain scan (parallel)
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours, same cadence as the 6h cron
+  workflow_dispatch:
+    inputs:
+      max_candidates:
+        description: "Brandable candidates to check (default 400)"
+        required: false
+        default: "400"
+      shards:
+        description: "Parallel shards (default 4)"
+        required: false
+        default: "4"
+
+permissions:
+  contents: write   # combine job commits results/scan/ back to the repo
+
+concurrency:
+  group: dropped-scan
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    name: Fetch drop list + shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      shards: ${{ steps.shard.outputs.shards }}
+      candidates: ${{ steps.shard.outputs.candidates }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch + shard candidates
+        id: shard
+        run: |
+          python3 scripts/fetch_candidates.py \
+            --max-candidates "${{ inputs.max_candidates || 400 }}" \
+            --shards "${{ inputs.shards || 4 }}" --out-dir out
+          echo "shards=$(python3 -c "import json; m=json.load(open('out/manifest.json')); print(json.dumps([str(i) for i in range(m['shards'])]))")" >> "$GITHUB_OUTPUT"
+          echo "candidates=$(python3 -c "import json; print(json.load(open('out/manifest.json'))['candidates'])")" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shards
+          path: out/
+          retention-days: 2
+
+  check:
+    name: Check shard ${{ matrix.shard }}
+    needs: fetch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJson(needs.fetch.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: shards
+          path: out
+      - name: Check shard
+        run: |
+          python3 scripts/scan_shard.py \
+            --input "out/shard_${{ matrix.shard }}.json" \
+            --output "out/result_${{ matrix.shard }}.json" \
+            --shard-index "${{ matrix.shard }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: result-${{ matrix.shard }}
+          path: out/result_${{ matrix.shard }}.json
+          retention-days: 2
+
+  combine:
+    name: Merge + shortlist + commit
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: result-*
+          path: out
+          merge-multiple: true
+      - name: Merge shards + build shortlist
+        run: |
+          python3 scripts/combine_results.py \
+            --results-dir out --out-dir results/scan --top 20
+          mkdir -p "results/scan/$(date -u +%Y-%m-%d)"
+          cp results/scan/merged.json "results/scan/$(date -u +%Y-%m-%d)/merged.json"
+          cp results/scan/shortlist.md "results/scan/$(date -u +%Y-%m-%d)/shortlist.md"
+      - name: Commit results
+        run: |
+          git config user.name "mukdo-compute"
+          git config user.email "mukdo-compute@users.noreply.github.com"
+          git add results/scan/
+          git diff --cached --quiet || git commit -m "scan $(date -u +%Y-%m-%dT%H:%M:%SZ): $(python3 -c "import json; d=json.load(open('results/scan/merged.json')); print(f\"{d['available']} available of {d['total']} checked\")")"
+          git push

@@ -1,0 +1,76 @@
+# Pre-processing pipeline — daily re-run over stored scan results.
+#
+# Mukdo COMPUTE POWER build (owner-approved 2026-12-02). Ranked use #2
+# in the council debate: shrink raw material locally BEFORE any token
+# is spent on a model. This workflow re-runs scripts/preprocess.py
+# over the latest scan results in the repo (and smoke-checks the text
+# scorer on the sample posts), then commits the shortlist.
+#
+# FREE-TIER MATH: one job, ~2 min/day = ~60 min/month. Negligible.
+# Pure Python standard library by default (TF-IDF backend). The
+# MiniLM backend is used only if sentence-transformers is installed;
+# the workflow installs it on the runner (~2 min extra) when the
+# dispatch input backend=minilm is chosen — otherwise TF-IDF runs.
+#
+# Deploy: copy into the same repo as dropped-domain-scan.yml:
+#   .github/workflows/preprocess.yml  (this file)
+#   scripts/preprocess.py
+
+name: Pre-process scan results (daily)
+
+on:
+  schedule:
+    - cron: "0 7 * * *"   # daily 07:00 UTC
+  workflow_dispatch:
+    inputs:
+      backend:
+        description: "Semantic backend (tfidf|minilm)"
+        required: false
+        default: "tfidf"
+      top:
+        description: "Shortlist size"
+        required: false
+        default: "20"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preprocess
+  cancel-in-progress: false
+
+jobs:
+  preprocess:
+    name: Score + filter latest results
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install MiniLM backend (only when requested)
+        if: inputs.backend == 'minilm'
+        run: |
+          python3 -m pip install --quiet sentence-transformers
+      - name: Score latest scan + smoke-check text scorer
+        run: |
+          if [ -f results/scan/latest.json ]; then
+            python3 -c "import json; d=json.load(open('results/scan/latest.json')); open('/tmp/names.json','w').write(json.dumps([r['domain'] for r in d['results'] if r['status']=='available']))"
+            python3 scripts/preprocess.py domains --input /tmp/names.json \
+              --top "${{ inputs.top || 20 }}" \
+              --backend "${{ inputs.backend || 'tfidf' }}" \
+              > results/scan/shortlist-daily.json
+          else
+            echo "no results/scan/latest.json yet — skipping domain step"
+          fi
+          python3 scripts/preprocess.py text --input tests/sample_posts.txt \
+            --out /tmp/scored-posts.jsonl
+          cat /tmp/scored-posts.jsonl
+      - name: Commit shortlist
+        run: |
+          git config user.name "mukdo-compute"
+          git config user.email "mukdo-compute@users.noreply.github.com"
+          git add results/scan/shortlist-daily.json
+          git diff --cached --quiet || git commit -m "preprocess $(date -u +%Y-%m-%d): daily shortlist"
+          git push
