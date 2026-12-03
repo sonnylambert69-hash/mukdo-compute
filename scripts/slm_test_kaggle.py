@@ -178,7 +178,7 @@ def main():
     ap.add_argument("--max-new-tokens", type=int, default=256)
     ap.add_argument("--baseline-only", action="store_true")
     ap.add_argument("--out", default=None)
-    args = ap.parse_args()
+    args, _unknown = ap.parse_known_args()  # notebook kernels inject their own argv; ignore extras
 
     print(f"TASK: score {len(TASK_NAMES)} domain names 0-10 "
           f"(brandable + relevant to the Mukdo AI project)")
