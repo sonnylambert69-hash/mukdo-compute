@@ -166,9 +166,9 @@
   }
  ],
  "timings_s": {
-  "regex_scoring": 0.002,
-  "semantic_filter": 0.009,
-  "total": 0.011
+  "regex_scoring": 0.001,
+  "semantic_filter": 0.006,
+  "total": 0.008
  },
  "backend": "tfidf"
 }
