@@ -1,0 +1,174 @@
+{
+ "input": "/tmp/names.json",
+ "names": 393,
+ "top_by_regex_score": [
+  {
+   "domain": "zukishop.com",
+   "score": 85
+  },
+  {
+   "domain": "yaxstore.com",
+   "score": 85
+  },
+  {
+   "domain": "vofoshop.com",
+   "score": 85
+  },
+  {
+   "domain": "usatgold.com",
+   "score": 85
+  },
+  {
+   "domain": "uponshop.com",
+   "score": 85
+  },
+  {
+   "domain": "teroshop.com",
+   "score": 85
+  },
+  {
+   "domain": "storeina.com",
+   "score": 85
+  },
+  {
+   "domain": "sogoldie.com",
+   "score": 85
+  },
+  {
+   "domain": "shopzae.com",
+   "score": 85
+  },
+  {
+   "domain": "shopxiao.com",
+   "score": 85
+  },
+  {
+   "domain": "shopoice.com",
+   "score": 85
+  },
+  {
+   "domain": "shopfixo.com",
+   "score": 85
+  },
+  {
+   "domain": "shopecle.com",
+   "score": 85
+  },
+  {
+   "domain": "shopbou.com",
+   "score": 85
+  },
+  {
+   "domain": "sacoshop.com",
+   "score": 85
+  },
+  {
+   "domain": "rawishop.com",
+   "score": 85
+  },
+  {
+   "domain": "megeshop.com",
+   "score": 85
+  },
+  {
+   "domain": "lekeshop.com",
+   "score": 85
+  },
+  {
+   "domain": "legitexs.com",
+   "score": 85
+  },
+  {
+   "domain": "kapeshop.com",
+   "score": 85
+  }
+ ],
+ "top_by_semantic": [
+  {
+   "domain": "kocbusiness.com",
+   "similarity": 0.5767
+  },
+  {
+   "domain": "jhcbusiness.com",
+   "similarity": 0.5767
+  },
+  {
+   "domain": "sqlbusiness.com",
+   "similarity": 0.5728
+  },
+  {
+   "domain": "goldcgo.com",
+   "similarity": 0.3324
+  },
+  {
+   "domain": "goldter.com",
+   "similarity": 0.3192
+  },
+  {
+   "domain": "goldmaxo.com",
+   "similarity": 0.2961
+  },
+  {
+   "domain": "goldemdr.com",
+   "similarity": 0.2883
+  },
+  {
+   "domain": "goldngtg.com",
+   "similarity": 0.2834
+  },
+  {
+   "domain": "goldxauto.com",
+   "similarity": 0.2808
+  },
+  {
+   "domain": "aimashop.com",
+   "similarity": 0.2749
+  },
+  {
+   "domain": "goldloots.com",
+   "similarity": 0.2727
+  },
+  {
+   "domain": "goldswings.com",
+   "similarity": 0.2697
+  },
+  {
+   "domain": "goldvnxau.com",
+   "similarity": 0.2667
+  },
+  {
+   "domain": "goldseapc.com",
+   "similarity": 0.2645
+  },
+  {
+   "domain": "goldbondhld.com",
+   "similarity": 0.246
+  },
+  {
+   "domain": "goldendabba.com",
+   "similarity": 0.2452
+  },
+  {
+   "domain": "goldenfount.com",
+   "similarity": 0.2444
+  },
+  {
+   "domain": "goldeagleok.com",
+   "similarity": 0.2409
+  },
+  {
+   "domain": "aidarashop.com",
+   "similarity": 0.2361
+  },
+  {
+   "domain": "aiashophn.com",
+   "similarity": 0.223
+  }
+ ],
+ "timings_s": {
+  "regex_scoring": 0.002,
+  "semantic_filter": 0.009,
+  "total": 0.011
+ },
+ "backend": "tfidf"
+}
