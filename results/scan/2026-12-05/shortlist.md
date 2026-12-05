@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-05T05:45:28.295950+00:00
+# Dropped-domain scan — 2026-12-05T15:06:55.287949+00:00
 
-Checked 400 names across 4 shards: 396 available, 4 taken, 0 unknown. Slowest shard 25.9s. Backend: tfidf.
+Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest shard 29.0s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -27,23 +27,23 @@ Checked 400 names across 4 shards: 396 available, 4 taken, 0 unknown. Slowest sh
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businesstog.com — 0.6962
-- businessploy.com — 0.6102
-- iecbusiness.com — 0.5466
-- goldawg.com — 0.2979
-- goldaca.com — 0.2977
-- goldvro.com — 0.2868
-- goldkau.com — 0.2809
-- goldnnn.com — 0.2805
-- goldanera.com — 0.2594
-- aimsshop.com — 0.2582
-- goldtmtg.com — 0.2577
-- goldsosgp.com — 0.2547
-- goldaabbg.com — 0.2501
-- goldgramg.com — 0.2462
-- goldenpvc.com — 0.2462
-- goldspinz.com — 0.2419
-- goldstarcpr.com — 0.2359
-- goldtontine.com — 0.2358
-- goldenaears.com — 0.2354
-- goldalighn.com — 0.2315
+- businesstog.com — 0.6961
+- businessploy.com — 0.6101
+- iecbusiness.com — 0.5464
+- goldawg.com — 0.2977
+- goldaca.com — 0.2975
+- goldvro.com — 0.2866
+- goldkau.com — 0.2807
+- goldnnn.com — 0.2802
+- goldanera.com — 0.2592
+- aimsshop.com — 0.2581
+- goldtmtg.com — 0.2575
+- goldsosgp.com — 0.2545
+- goldaabbg.com — 0.2499
+- goldgramg.com — 0.246
+- goldenpvc.com — 0.246
+- goldspinz.com — 0.2417
+- goldstarcpr.com — 0.2357
+- goldtontine.com — 0.2356
+- goldenaears.com — 0.2351
+- goldalighn.com — 0.2313
