@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-06T05:29:51.597097+00:00
+# Dropped-domain scan — 2026-12-06T15:06:54.730002+00:00
 
-Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest shard 28.2s. Backend: tfidf.
+Checked 400 names across 4 shards: 400 available, 0 taken, 0 unknown. Slowest shard 27.6s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -28,22 +28,22 @@ Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest sh
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
 - abcebusiness.com — 0.5593
-- goldoma.com — 0.32
-- goldenlu.com — 0.3015
-- goldaqar.com — 0.2943
-- goldbetk.com — 0.2905
-- goldenbuh.com — 0.2788
-- goldsinspa.com — 0.2786
-- goldchipro.com — 0.274
-- goldenspaw.com — 0.2686
-- goldsicily.com — 0.2615
-- goldstarwv.com — 0.2556
-- goldgoodway.com — 0.2473
-- goldtraderz.com — 0.2419
-- bussdownshop.com — 0.2337
-- aipasstore.com — 0.225
+- goldoma.com — 0.3205
+- goldenlu.com — 0.3019
+- goldaqar.com — 0.2959
+- goldbetk.com — 0.291
+- goldenbuh.com — 0.2793
+- goldsinspa.com — 0.279
+- goldchipro.com — 0.2756
+- goldenspaw.com — 0.2698
+- goldsicily.com — 0.262
+- goldstarwv.com — 0.256
+- goldgoodway.com — 0.2477
+- goldtraderz.com — 0.2429
+- bussdownshop.com — 0.2336
+- aipasstore.com — 0.2251
 - aistiashop.com — 0.2239
-- oldgoldbbq.com — 0.2144
-- golfhotshop.com — 0.2111
-- aivideoshub.com — 0.1816
-- aivideohubs.com — 0.1785
+- oldgoldbbq.com — 0.2149
+- golfhotshop.com — 0.2114
+- aivideoshub.com — 0.1849
+- aivideohubs.com — 0.1794
