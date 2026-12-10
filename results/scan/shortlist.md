@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-09T09:13:28.531261+00:00
+# Dropped-domain scan — 2026-12-10T02:14:17.076976+00:00
 
-Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 28.5s. Backend: tfidf.
+Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest shard 27.9s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -27,23 +27,23 @@ Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest sh
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businesscob.com — 0.6681
-- businessusd.com — 0.6463
-- businesseur.com — 0.6361
-- kgsbusiness.com — 0.5495
-- goldtco.com — 0.309
-- golderide.com — 0.2779
-- goldaec.com — 0.2773
-- goldkaps.com — 0.2763
-- goldctrl.com — 0.2652
-- goldeeagle.com — 0.2425
-- goldenzayt.com — 0.2388
-- golddealss.com — 0.2382
-- goldprisma.com — 0.2368
-- goldnswkj.com — 0.2353
-- goldkeypay.com — 0.2343
-- goldspinach.com — 0.2286
-- goldenhalls.com — 0.2282
-- goldbergtv.com — 0.2275
-- goldcoastndt.com — 0.2247
-- goldgramusa.com — 0.2208
+- businesscob.com — 0.6679
+- businessusd.com — 0.6462
+- businesseur.com — 0.636
+- kgsbusiness.com — 0.5493
+- goldtco.com — 0.3087
+- golderide.com — 0.2771
+- goldaec.com — 0.2769
+- goldkaps.com — 0.2758
+- goldctrl.com — 0.2648
+- goldeeagle.com — 0.2422
+- goldenzayt.com — 0.2385
+- golddealss.com — 0.2378
+- goldprisma.com — 0.2365
+- goldnswkj.com — 0.235
+- goldkeypay.com — 0.234
+- goldspinach.com — 0.2284
+- goldenhalls.com — 0.2279
+- goldbergtv.com — 0.2272
+- goldcoastndt.com — 0.2244
+- goldgramusa.com — 0.2205
