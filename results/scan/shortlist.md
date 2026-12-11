@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-10T21:54:10.256702+00:00
+# Dropped-domain scan — 2026-12-11T13:21:38.301952+00:00
 
-Checked 400 names across 4 shards: 396 available, 4 taken, 0 unknown. Slowest shard 28.4s. Backend: tfidf.
+Checked 400 names across 4 shards: 391 available, 9 taken, 0 unknown. Slowest shard 28.1s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- imgite.com — 90/100
-- zwvideos.com — 85/100
-- weapshop.com — 85/100
-- utoushop.com — 85/100
-- ujoyshop.com — 85/100
-- temishop.com — 85/100
-- storetak.com — 85/100
-- shopugu.com — 85/100
-- shophovi.com — 85/100
-- shopdewu.com — 85/100
-- pinishop.com — 85/100
-- oqushop.com — 85/100
-- opayshop.com — 85/100
-- obloshop.com — 85/100
-- legolda.com — 85/100
-- jasishop.com — 85/100
-- gmcvideo.com — 85/100
-- eshopze.com — 85/100
-- aswstore.com — 85/100
-- shoppise.com — 83/100
+- uefstore.com — 85/100
+- storeplu.com — 85/100
+- shopzoda.com — 85/100
+- shoptoza.com — 85/100
+- shopoir.com — 85/100
+- shopatal.com — 85/100
+- orgogold.com — 85/100
+- octvideo.com — 85/100
+- kmvideos.com — 85/100
+- kirstore.com — 85/100
+- kaposhop.com — 85/100
+- julushop.com — 85/100
+- ijmashop.com — 85/100
+- huneshop.com — 85/100
+- hocashop.com — 85/100
+- hepvideo.com — 85/100
+- hcavideo.com — 85/100
+- eyvideo.com — 85/100
+- evapshop.com — 85/100
+- dagashop.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- qbbusiness.com — 0.5508
-- dpabusiness.com — 0.5246
-- ikkbusiness.com — 0.5167
-- fmsbusiness.com — 0.5167
-- sorabusiness.com — 0.5018
-- vnetbusiness.com — 0.4915
-- goldsnus.com — 0.2939
-- goldxcard.com — 0.2792
-- goldnesters.com — 0.272
-- goldriyal.com — 0.2674
-- goldenwoven.com — 0.2546
-- goldcardnft.com — 0.2529
-- goldenluffa.com — 0.2458
-- goldkaphaus.com — 0.2426
-- goldenlymade.com — 0.2405
-- goldwatergin.com — 0.2404
-- goldgieandco.com — 0.2401
-- goldengalata.com — 0.237
-- goldleadroad.com — 0.2326
-- goldandtrust.com — 0.2319
+- businessfob.com — 0.6176
+- loubusiness.com — 0.5326
+- pdgbusiness.com — 0.521
+- omzobusiness.com — 0.4955
+- bpaybusiness.com — 0.4889
+- bisibusiness.com — 0.4889
+- mukabshop.com — 0.3378
+- goldivf.com — 0.3214
+- goldscree.com — 0.3142
+- goldminig.com — 0.2856
+- gonrulgold.com — 0.2761
+- goldncabin.com — 0.2702
+- goldendiyar.com — 0.2659
+- goldensafec.com — 0.2641
+- goldenekicks.com — 0.2554
+- goldenkeyabc.com — 0.245
+- aichsstore.com — 0.242
+- aiphotostore.com — 0.2168
+- izsgold.com — 0.1873
+- perpgold.com — 0.1775
