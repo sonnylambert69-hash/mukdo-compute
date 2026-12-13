@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-13T03:48:40.130193+00:00
+# Dropped-domain scan — 2026-12-13T20:49:13.765832+00:00
 
-Checked 400 names across 4 shards: 393 available, 7 taken, 0 unknown. Slowest shard 29.0s. Backend: tfidf.
+Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 29.9s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- yifashop.com — 85/100
-- videosht.com — 85/100
-- uparshop.com — 85/100
-- umtstore.com — 85/100
-- spambotu.com — 85/100
-- sogegold.com — 85/100
-- shoperyo.com — 85/100
-- shopbego.com — 85/100
-- rgvideos.com — 85/100
-- qlueshop.com — 85/100
-- qgsvideo.com — 85/100
-- negoldia.com — 85/100
-- moatlas.com — 85/100
-- hxrvideo.com — 85/100
-- goldenha.com — 85/100
-- fetashop.com — 85/100
-- egoldex.com — 85/100
-- beshopes.com — 85/100
-- behishop.com — 85/100
-- aianshop.com — 85/100
+- yezashop.com — 85/100
+- wopstore.com — 85/100
+- videoec.com — 85/100
+- sofatlas.com — 85/100
+- shopketi.com — 85/100
+- rufoshop.com — 85/100
+- pagbrain.com — 85/100
+- orystore.com — 85/100
+- nedoshop.com — 85/100
+- mosagold.com — 85/100
+- idlstore.com — 85/100
+- fikoshop.com — 85/100
+- bagushop.com — 85/100
+- veemshop.com — 83/100
+- shopveem.com — 83/100
+- shopsoom.com — 83/100
+- shoppado.com — 83/100
+- shoporee.com — 83/100
+- shopoii.com — 83/100
+- gootshop.com — 83/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- nilbusiness.com — 0.5445
-- mmsbusiness.com — 0.5406
-- insobusiness.com — 0.5282
-- cdekbusiness.com — 0.5118
-- goldisr.com — 0.2919
-- goldenha.com — 0.2834
-- aianshop.com — 0.2745
-- goldsmtp.com — 0.2739
-- goldruzh.com — 0.2701
-- goldyseas.com — 0.2643
-- goldenscove.com — 0.2568
-- goldlendco.com — 0.2457
-- goldafshan.com — 0.2449
-- goldenmarkt.com — 0.2323
-- goldenfanou.com — 0.2292
-- goldrootinc.com — 0.2288
-- goldenrosesa.com — 0.224
-- goldundwert.com — 0.2207
-- goldenosprey.com — 0.2194
-- aistorescale.com — 0.2035
+- takbusiness.com — 0.5589
+- edobusiness.com — 0.5501
+- yunbusiness.com — 0.5462
+- sdmbusiness.com — 0.5462
+- goldfon.com — 0.2965
+- goldpayy.com — 0.2766
+- goldalgn.com — 0.2727
+- goldfishr.com — 0.2626
+- goldbunch.com — 0.2585
+- goldenmono.com — 0.2558
+- goldendjin.com — 0.2557
+- goldqrcode.com — 0.2507
+- goalgogold.com — 0.2496
+- goldenghana.com — 0.2458
+- goldpitcher.com — 0.241
+- goldleollc.com — 0.241
+- goldenbrein.com — 0.2382
+- goldenkiraz.com — 0.2369
+- goldmybrand.com — 0.2334
+- goldsbetinr.com — 0.2327
