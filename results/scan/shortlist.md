@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-13T20:49:13.765832+00:00
+# Dropped-domain scan — 2026-12-14T12:05:35.159444+00:00
 
-Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 29.9s. Backend: tfidf.
+Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest shard 27.6s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- yezashop.com — 85/100
-- wopstore.com — 85/100
-- videoec.com — 85/100
-- sofatlas.com — 85/100
-- shopketi.com — 85/100
-- rufoshop.com — 85/100
-- pagbrain.com — 85/100
-- orystore.com — 85/100
-- nedoshop.com — 85/100
-- mosagold.com — 85/100
-- idlstore.com — 85/100
-- fikoshop.com — 85/100
-- bagushop.com — 85/100
-- veemshop.com — 83/100
-- shopveem.com — 83/100
-- shopsoom.com — 83/100
-- shoppado.com — 83/100
-- shoporee.com — 83/100
-- shopoii.com — 83/100
-- gootshop.com — 83/100
+- kegold.com — 90/100
+- xikushop.com — 85/100
+- videogel.com — 85/100
+- unaishop.com — 85/100
+- sibushop.com — 85/100
+- shopidan.com — 85/100
+- shopelka.com — 85/100
+- shopaeki.com — 85/100
+- pteclear.com — 85/100
+- pqistore.com — 85/100
+- oyagold.com — 85/100
+- munoshop.com — 85/100
+- lmistore.com — 85/100
+- jahashop.com — 85/100
+- eshopya.com — 85/100
+- eshopnav.com — 85/100
+- atlasufo.com — 85/100
+- arbigold.com — 85/100
+- anipatch.com — 85/100
+- aigoldex.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- takbusiness.com — 0.5589
-- edobusiness.com — 0.5501
-- yunbusiness.com — 0.5462
-- sdmbusiness.com — 0.5462
-- goldfon.com — 0.2965
-- goldpayy.com — 0.2766
-- goldalgn.com — 0.2727
-- goldfishr.com — 0.2626
-- goldbunch.com — 0.2585
-- goldenmono.com — 0.2558
-- goldendjin.com — 0.2557
-- goldqrcode.com — 0.2507
-- goalgogold.com — 0.2496
-- goldenghana.com — 0.2458
-- goldpitcher.com — 0.241
-- goldleollc.com — 0.241
-- goldenbrein.com — 0.2382
-- goldenkiraz.com — 0.2369
-- goldmybrand.com — 0.2334
-- goldsbetinr.com — 0.2327
+- businessao.com — 0.6717
+- businessrpg.com — 0.6183
+- siabusiness.com — 0.5414
+- rowbusiness.com — 0.5327
+- bskbusiness.com — 0.5327
+- goldashop.com — 0.3603
+- goldyv.com — 0.2984
+- goldarb.com — 0.2771
+- goldgcc.com — 0.2762
+- goldsinc.com — 0.2697
+- goldyhat.com — 0.2592
+- goldenbuz.com — 0.2397
+- goldstaple.com — 0.2356
+- goldwellz.com — 0.235
+- ainycshop.com — 0.2336
+- goldgranny.com — 0.2278
+- goldensoils.com — 0.2245
+- gowithzgold.com — 0.2233
+- goldmanarch.com — 0.222
+- goldnajafi.com — 0.2204
