@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-14T12:05:35.159444+00:00
+# Dropped-domain scan — 2026-12-15T13:40:18.115298+00:00
 
-Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest shard 27.6s. Backend: tfidf.
+Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 29.5s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- kegold.com — 90/100
-- xikushop.com — 85/100
-- videogel.com — 85/100
-- unaishop.com — 85/100
-- sibushop.com — 85/100
-- shopidan.com — 85/100
-- shopelka.com — 85/100
-- shopaeki.com — 85/100
-- pteclear.com — 85/100
-- pqistore.com — 85/100
-- oyagold.com — 85/100
-- munoshop.com — 85/100
-- lmistore.com — 85/100
-- jahashop.com — 85/100
-- eshopya.com — 85/100
-- eshopnav.com — 85/100
-- atlasufo.com — 85/100
-- arbigold.com — 85/100
-- anipatch.com — 85/100
-- aigoldex.com — 85/100
+- agiten.com — 90/100
+- zipshope.com — 85/100
+- zezstore.com — 85/100
+- zekishop.com — 85/100
+- yukeshop.com — 85/100
+- videoske.com — 85/100
+- videoimb.com — 85/100
+- vepeshop.com — 85/100
+- uyustore.com — 85/100
+- usakshop.com — 85/100
+- shopziti.com — 85/100
+- shopzefi.com — 85/100
+- shopvode.com — 85/100
+- shoptoya.com — 85/100
+- qiyashop.com — 85/100
+- oyungold.com — 85/100
+- mieshops.com — 85/100
+- leshopro.com — 85/100
+- haneshop.com — 85/100
+- gergitek.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businessao.com — 0.6717
-- businessrpg.com — 0.6183
-- siabusiness.com — 0.5414
-- rowbusiness.com — 0.5327
-- bskbusiness.com — 0.5327
-- goldashop.com — 0.3603
-- goldyv.com — 0.2984
-- goldarb.com — 0.2771
-- goldgcc.com — 0.2762
-- goldsinc.com — 0.2697
-- goldyhat.com — 0.2592
-- goldenbuz.com — 0.2397
-- goldstaple.com — 0.2356
-- goldwellz.com — 0.235
-- ainycshop.com — 0.2336
-- goldgranny.com — 0.2278
-- goldensoils.com — 0.2245
-- gowithzgold.com — 0.2233
-- goldmanarch.com — 0.222
-- goldnajafi.com — 0.2204
+- businessrwa.com — 0.6121
+- aijbusiness.com — 0.5223
+- umabusiness.com — 0.5176
+- mnhbusiness.com — 0.5097
+- lgwbusiness.com — 0.5097
+- aiwsbusiness.com — 0.4918
+- cctvbusiness.com — 0.4845
+- goldenmk.com — 0.2974
+- goldimers.com — 0.2874
+- goldenapx.com — 0.2846
+- goldshapan.com — 0.2783
+- goldstarhp.com — 0.2688
+- goldtechhk.com — 0.2614
+- golddettox.com — 0.259
+- goldrepgod.com — 0.2578
+- goldenblom.com — 0.256
+- goldhillnc.com — 0.2554
+- golddragonn.com — 0.2462
+- bustbrain.com — 0.2261
+- airkkshop.com — 0.2058
