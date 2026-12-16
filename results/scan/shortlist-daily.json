@@ -1,174 +1,174 @@
 {
  "input": "/tmp/names.json",
- "names": 394,
+ "names": 397,
  "top_by_regex_score": [
   {
-   "domain": "kegold.com",
+   "domain": "agiten.com",
    "score": 90
   },
   {
-   "domain": "xikushop.com",
+   "domain": "zipshope.com",
    "score": 85
   },
   {
-   "domain": "videogel.com",
+   "domain": "zezstore.com",
    "score": 85
   },
   {
-   "domain": "unaishop.com",
+   "domain": "zekishop.com",
    "score": 85
   },
   {
-   "domain": "sibushop.com",
+   "domain": "yukeshop.com",
    "score": 85
   },
   {
-   "domain": "shopidan.com",
+   "domain": "videoske.com",
    "score": 85
   },
   {
-   "domain": "shopelka.com",
+   "domain": "videoimb.com",
    "score": 85
   },
   {
-   "domain": "shopaeki.com",
+   "domain": "vepeshop.com",
    "score": 85
   },
   {
-   "domain": "pteclear.com",
+   "domain": "uyustore.com",
    "score": 85
   },
   {
-   "domain": "pqistore.com",
+   "domain": "usakshop.com",
    "score": 85
   },
   {
-   "domain": "oyagold.com",
+   "domain": "shopziti.com",
    "score": 85
   },
   {
-   "domain": "munoshop.com",
+   "domain": "shopzefi.com",
    "score": 85
   },
   {
-   "domain": "lmistore.com",
+   "domain": "shopvode.com",
    "score": 85
   },
   {
-   "domain": "jahashop.com",
+   "domain": "shoptoya.com",
    "score": 85
   },
   {
-   "domain": "eshopya.com",
+   "domain": "qiyashop.com",
    "score": 85
   },
   {
-   "domain": "eshopnav.com",
+   "domain": "oyungold.com",
    "score": 85
   },
   {
-   "domain": "atlasufo.com",
+   "domain": "mieshops.com",
    "score": 85
   },
   {
-   "domain": "arbigold.com",
+   "domain": "leshopro.com",
    "score": 85
   },
   {
-   "domain": "anipatch.com",
+   "domain": "haneshop.com",
    "score": 85
   },
   {
-   "domain": "aigoldex.com",
+   "domain": "gergitek.com",
    "score": 85
   }
  ],
  "top_by_semantic": [
   {
-   "domain": "businessao.com",
-   "similarity": 0.6717
+   "domain": "businessrwa.com",
+   "similarity": 0.6121
   },
   {
-   "domain": "businessrpg.com",
-   "similarity": 0.6183
+   "domain": "aijbusiness.com",
+   "similarity": 0.5223
   },
   {
-   "domain": "siabusiness.com",
-   "similarity": 0.5414
+   "domain": "umabusiness.com",
+   "similarity": 0.5176
   },
   {
-   "domain": "rowbusiness.com",
-   "similarity": 0.5327
+   "domain": "mnhbusiness.com",
+   "similarity": 0.5097
   },
   {
-   "domain": "bskbusiness.com",
-   "similarity": 0.5327
+   "domain": "lgwbusiness.com",
+   "similarity": 0.5097
   },
   {
-   "domain": "goldashop.com",
-   "similarity": 0.3603
+   "domain": "aiwsbusiness.com",
+   "similarity": 0.4918
   },
   {
-   "domain": "goldyv.com",
-   "similarity": 0.2984
+   "domain": "cctvbusiness.com",
+   "similarity": 0.4845
   },
   {
-   "domain": "goldarb.com",
-   "similarity": 0.2771
+   "domain": "goldenmk.com",
+   "similarity": 0.2974
   },
   {
-   "domain": "goldgcc.com",
-   "similarity": 0.2762
+   "domain": "goldimers.com",
+   "similarity": 0.2874
   },
   {
-   "domain": "goldsinc.com",
-   "similarity": 0.2697
+   "domain": "goldenapx.com",
+   "similarity": 0.2846
   },
   {
-   "domain": "goldyhat.com",
-   "similarity": 0.2592
+   "domain": "goldshapan.com",
+   "similarity": 0.2783
   },
   {
-   "domain": "goldenbuz.com",
-   "similarity": 0.2397
+   "domain": "goldstarhp.com",
+   "similarity": 0.2688
   },
   {
-   "domain": "goldstaple.com",
-   "similarity": 0.2356
+   "domain": "goldtechhk.com",
+   "similarity": 0.2614
   },
   {
-   "domain": "goldwellz.com",
-   "similarity": 0.235
+   "domain": "golddettox.com",
+   "similarity": 0.259
   },
   {
-   "domain": "ainycshop.com",
-   "similarity": 0.2336
+   "domain": "goldrepgod.com",
+   "similarity": 0.2578
   },
   {
-   "domain": "goldgranny.com",
-   "similarity": 0.2278
+   "domain": "goldenblom.com",
+   "similarity": 0.256
   },
   {
-   "domain": "goldensoils.com",
-   "similarity": 0.2245
+   "domain": "goldhillnc.com",
+   "similarity": 0.2554
   },
   {
-   "domain": "gowithzgold.com",
-   "similarity": 0.2233
+   "domain": "golddragonn.com",
+   "similarity": 0.2462
   },
   {
-   "domain": "goldmanarch.com",
-   "similarity": 0.222
+   "domain": "bustbrain.com",
+   "similarity": 0.2261
   },
   {
-   "domain": "goldnajafi.com",
-   "similarity": 0.2204
+   "domain": "airkkshop.com",
+   "similarity": 0.2058
   }
  ],
  "timings_s": {
   "regex_scoring": 0.002,
-  "semantic_filter": 0.01,
-  "total": 0.013
+  "semantic_filter": 0.008,
+  "total": 0.01
  },
  "backend": "tfidf"
 }
