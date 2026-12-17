@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-17T12:16:29.191912+00:00
+# Dropped-domain scan — 2026-12-17T21:45:02.628344+00:00
 
-Checked 400 names across 4 shards: 393 available, 7 taken, 0 unknown. Slowest shard 29.8s. Backend: tfidf.
+Checked 400 names across 4 shards: 392 available, 8 taken, 0 unknown. Slowest shard 30.0s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -29,21 +29,21 @@ Checked 400 names across 4 shards: 393 available, 7 taken, 0 unknown. Slowest sh
 
 - imnbusiness.com — 0.5782
 - cnkrbusiness.com — 0.5497
-- goldgeass.com — 0.3046
-- goldcypress.com — 0.2853
-- goldpornch.com — 0.2796
-- goldenhrsg.com — 0.279
-- goldensapero.com — 0.2679
-- goldenfixcar.com — 0.266
-- goldsgymasr.com — 0.2629
-- goldencapgin.com — 0.2591
+- goldgeass.com — 0.3045
+- goldcypress.com — 0.2852
+- goldpornch.com — 0.2795
+- goldenhrsg.com — 0.2789
+- goldensapero.com — 0.2678
+- goldenfixcar.com — 0.2659
+- goldsgymasr.com — 0.2628
+- goldencapgin.com — 0.259
 - goldencitysk.com — 0.2524
 - busshoppe.com — 0.2511
-- aincshop.com — 0.2238
+- aincshop.com — 0.2237
 - aiioshop.com — 0.2137
-- aiplstore.com — 0.1979
+- aiplstore.com — 0.1978
 - cikgold.com — 0.1929
-- ihagold.com — 0.1869
+- ihagold.com — 0.1868
 - airwaystore.com — 0.1759
 - aircarestore.com — 0.1736
 - recovagold.com — 0.1734
