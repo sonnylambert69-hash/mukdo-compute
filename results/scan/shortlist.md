@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-16T20:43:37.967600+00:00
+# Dropped-domain scan — 2026-12-17T04:25:09.742524+00:00
 
-Checked 400 names across 4 shards: 393 available, 7 taken, 0 unknown. Slowest shard 29.6s. Backend: tfidf.
+Checked 400 names across 4 shards: 392 available, 8 taken, 0 unknown. Slowest shard 27.4s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -28,22 +28,22 @@ Checked 400 names across 4 shards: 393 available, 7 taken, 0 unknown. Slowest sh
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
 - businessski.com — 0.6213
-- businesslow.com — 0.6181
-- tanbusiness.com — 0.5342
+- businesslow.com — 0.618
+- tanbusiness.com — 0.5341
 - drybusiness.com — 0.5306
 - wypbusiness.com — 0.5228
-- dayubusiness.com — 0.507
-- golducup.com — 0.2831
-- goldenkaz.com — 0.2633
-- goldingera.com — 0.2575
-- goldenlov.com — 0.2572
-- goldbeths.com — 0.2567
-- goldstarg.com — 0.2564
-- goldenyeara.com — 0.2555
-- goldenvoys.com — 0.2553
-- goldensuri.com — 0.2526
-- goldnacci.com — 0.2513
-- goldifynow.com — 0.2415
+- dayubusiness.com — 0.5069
+- golducup.com — 0.2847
+- goldenkaz.com — 0.2636
+- goldingera.com — 0.2589
+- goldbeths.com — 0.2581
+- goldstarg.com — 0.2578
+- goldenlov.com — 0.2576
+- goldenyeara.com — 0.2559
+- goldenvoys.com — 0.2557
+- goldensuri.com — 0.253
+- goldnacci.com — 0.2527
+- goldifynow.com — 0.2428
+- goldenresid.com — 0.2407
 - aikostores.com — 0.2405
-- goldenresid.com — 0.2402
-- goldinirony.com — 0.233
+- goldinirony.com — 0.2343
