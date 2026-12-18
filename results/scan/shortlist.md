@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-18T17:18:10.906781+00:00
+# Dropped-domain scan — 2026-12-18T21:31:52.163228+00:00
 
-Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest shard 29.8s. Backend: tfidf.
+Checked 400 names across 4 shards: 392 available, 8 taken, 0 unknown. Slowest shard 30.4s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -27,23 +27,23 @@ Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest sh
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- ofwbusiness.com — 0.5501
-- ltobusiness.com — 0.5501
-- goldci.com — 0.3688
-- goldapl.com — 0.3007
-- goldenwi.com — 0.2932
-- goldenky.com — 0.2894
-- goldaster.com — 0.282
-- goldaromas.com — 0.2635
-- goldkeuze.com — 0.26
-- goldenimmu.com — 0.2469
-- goldhaingab.com — 0.2414
-- goldsbeteg.com — 0.2391
-- aireastore.com — 0.2217
-- setlineshop.com — 0.2159
-- aivoiceshop.com — 0.1962
+- ofwbusiness.com — 0.5499
+- ltobusiness.com — 0.5499
+- goldci.com — 0.3698
+- goldapl.com — 0.3019
+- goldenwi.com — 0.2944
+- goldenky.com — 0.2906
+- goldaster.com — 0.2832
+- goldaromas.com — 0.2646
+- goldkeuze.com — 0.261
+- goldenimmu.com — 0.2479
+- goldhaingab.com — 0.2425
+- goldsbeteg.com — 0.2401
+- aireastore.com — 0.2216
+- setlineshop.com — 0.2157
+- aivoiceshop.com — 0.196
 - shopashopa.com — 0.1804
 - aimetabrain.com — 0.178
-- hiagold.com — 0.1721
-- idagold.com — 0.1681
+- hiagold.com — 0.1731
+- idagold.com — 0.1691
 - aivideofixer.com — 0.1653
