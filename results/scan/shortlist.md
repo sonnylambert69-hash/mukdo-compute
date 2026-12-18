@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-18T03:44:19.158519+00:00
+# Dropped-domain scan — 2026-12-18T11:55:23.423881+00:00
 
-Checked 400 names across 4 shards: 392 available, 8 taken, 0 unknown. Slowest shard 30.0s. Backend: tfidf.
+Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 29.1s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- zestores.com — 85/100
-- videoloc.com — 85/100
-- taveshop.com — 85/100
-- shopyayo.com — 85/100
-- shoporie.com — 85/100
-- seroshop.com — 85/100
-- ipoatlas.com — 85/100
-- ihagold.com — 85/100
-- heashop.com — 85/100
-- ataeshop.com — 85/100
-- ashopvix.com — 85/100
-- aincshop.com — 85/100
-- zaawshop.com — 83/100
-- storewoo.com — 83/100
-- qosstore.com — 83/100
-- zelunashop.com — 80/100
-- yesnostore.com — 80/100
-- yaghotshop.com — 80/100
-- xlarstore.com — 80/100
-- wsashop.com — 80/100
+- goldci.com — 90/100
+- wiboshop.com — 85/100
+- videofb.com — 85/100
+- uznstore.com — 85/100
+- uoneshop.com — 85/100
+- shopniab.com — 85/100
+- shopmutu.com — 85/100
+- shopluri.com — 85/100
+- shoperox.com — 85/100
+- shopaify.com — 85/100
+- piongold.com — 85/100
+- oushops.com — 85/100
+- nielshop.com — 85/100
+- nbaoshop.com — 85/100
+- juratlas.com — 85/100
+- idagold.com — 85/100
+- hqxvideo.com — 85/100
+- hitishop.com — 85/100
+- hiagold.com — 85/100
+- goldenwi.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- imnbusiness.com — 0.5782
-- cnkrbusiness.com — 0.5497
-- goldgeass.com — 0.3045
-- goldcypress.com — 0.2852
-- goldpornch.com — 0.2795
-- goldenhrsg.com — 0.2789
-- goldensapero.com — 0.2678
-- goldenfixcar.com — 0.2659
-- goldsgymasr.com — 0.2628
-- goldencapgin.com — 0.259
-- goldencitysk.com — 0.2524
-- busshoppe.com — 0.2511
-- aincshop.com — 0.2237
-- aiioshop.com — 0.2137
-- aiplstore.com — 0.1978
-- cikgold.com — 0.1929
-- ihagold.com — 0.1868
-- airwaystore.com — 0.1759
-- aircarestore.com — 0.1736
-- recovagold.com — 0.1734
+- ofwbusiness.com — 0.5473
+- ltobusiness.com — 0.5473
+- goldci.com — 0.3691
+- goldapl.com — 0.301
+- goldenwi.com — 0.2935
+- goldenky.com — 0.2897
+- goldaster.com — 0.2823
+- goldaromas.com — 0.2638
+- goldkeuze.com — 0.2603
+- goldenimmu.com — 0.2472
+- goldhaingab.com — 0.2417
+- goldsbeteg.com — 0.2394
+- aireastore.com — 0.2217
+- setlineshop.com — 0.2098
+- aivoiceshop.com — 0.1963
+- shopashopa.com — 0.1812
+- aimetabrain.com — 0.178
+- hiagold.com — 0.1723
+- idagold.com — 0.1684
+- aivideofixer.com — 0.1663
