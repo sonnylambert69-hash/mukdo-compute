@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-19T11:25:20.282715+00:00
+# Dropped-domain scan — 2026-12-19T16:27:49.541966+00:00
 
-Checked 400 names across 4 shards: 398 available, 2 taken, 0 unknown. Slowest shard 28.2s. Backend: tfidf.
+Checked 400 names across 4 shards: 396 available, 4 taken, 0 unknown. Slowest shard 28.5s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -28,22 +28,22 @@ Checked 400 names across 4 shards: 398 available, 2 taken, 0 unknown. Slowest sh
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
 - businesstw.com — 0.7062
-- sabbusiness.com — 0.5707
-- goldcta.com — 0.3171
-- goldensm.com — 0.2874
-- goldysoin.com — 0.2631
-- goldechile.com — 0.2616
-- goldendist.com — 0.2593
-- goldenliv.com — 0.2576
-- goldcellcom.com — 0.2511
-- goldengenss.com — 0.2499
+- sabbusiness.com — 0.5706
+- goldcta.com — 0.3169
+- goldensm.com — 0.2872
+- goldysoin.com — 0.2629
+- goldechile.com — 0.2614
+- goldendist.com — 0.2591
+- goldenliv.com — 0.2574
+- goldcellcom.com — 0.2509
+- goldengenss.com — 0.2497
 - aibetgold.com — 0.2464
-- goldieloks.com — 0.245
-- goldengarms.com — 0.2448
-- goldedibles.com — 0.2429
-- goldyelloy.com — 0.2411
-- goldfatloss.com — 0.2385
-- goldbewsvy.com — 0.2372
-- goldlinkage.com — 0.2362
-- goldfinchtz.com — 0.2308
-- itnineshop.com — 0.211
+- goldieloks.com — 0.2448
+- goldengarms.com — 0.2446
+- goldedibles.com — 0.2427
+- goldyelloy.com — 0.2407
+- goldfatloss.com — 0.2383
+- goldbewsvy.com — 0.2368
+- goldlinkage.com — 0.2361
+- goldfinchtz.com — 0.2306
+- itnineshop.com — 0.2108
