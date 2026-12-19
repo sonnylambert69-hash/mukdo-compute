@@ -1,43 +1,42 @@
 {
- "checked_at_utc": "2026-12-18T23:22:34.723658+00:00",
- "up": 8,
- "down": 1,
+ "checked_at_utc": "2026-12-19T04:00:24.442209+00:00",
+ "up": 9,
+ "down": 0,
  "results": [
   {
    "site": "mukdo.com",
    "url": "https://mukdo.com/",
-   "up": false,
-   "http_code": "000",
-   "error": "TimeoutError",
-   "ms": 15107
+   "up": true,
+   "http_code": 200,
+   "ms": 467
   },
   {
    "site": "www.mukdo.com",
    "url": "https://www.mukdo.com/",
    "up": true,
    "http_code": 200,
-   "ms": 7476
+   "ms": 935
   },
   {
    "site": "scammerkiller.com",
    "url": "https://scammerkiller.com/",
    "up": true,
    "http_code": 200,
-   "ms": 150
+   "ms": 82
   },
   {
    "site": "spammerkiller.com",
    "url": "https://spammerkiller.com/",
    "up": true,
    "http_code": 200,
-   "ms": 280
+   "ms": 203
   },
   {
    "site": "videodishes.com",
    "url": "https://videodishes.com/",
    "up": true,
    "http_code": 200,
-   "ms": 145
+   "ms": 114
   },
   {
    "site": "gite-namaste.com",
@@ -51,24 +50,24 @@
    "url": "https://clearpatchv2.com/",
    "up": true,
    "http_code": 200,
-   "ms": 285
+   "ms": 413
   },
   {
    "site": "gold-magnet.com",
    "url": "https://gold-magnet.com/",
    "up": true,
    "http_code": 200,
-   "ms": 295
+   "ms": 67
   },
   {
    "site": "mining-proxy",
    "url": "https://mukdo-mining-proxy-production.up.railway.app/health",
    "up": true,
    "http_code": 200,
-   "ms": 449
+   "ms": 370
   }
  ],
  "changes_vs_previous": [
-  "mukdo.com: UP -> DOWN"
+  "mukdo.com: DOWN -> UP"
  ]
 }
