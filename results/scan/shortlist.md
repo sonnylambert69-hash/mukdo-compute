@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-20T11:31:59.943204+00:00
+# Dropped-domain scan — 2026-12-20T16:44:07.517401+00:00
 
-Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 27.3s. Backend: tfidf.
+Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest shard 29.7s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -29,21 +29,21 @@ Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest sh
 
 - ubebusiness.com — 0.5678
 - jclbusiness.com — 0.564
-- golduc.com — 0.2867
-- goldlaaa.com — 0.248
-- goldenhzn.com — 0.2412
-- goldwiper.com — 0.2377
-- goldreuse.com — 0.2337
-- goldenroed.com — 0.2311
-- goldentill.com — 0.2298
-- goldenviza.com — 0.2288
-- goldenkerr.com — 0.2286
-- goldhamzzi.com — 0.2236
-- goldengooze.com — 0.2214
+- golduc.com — 0.2864
+- goldlaaa.com — 0.2478
+- goldenhzn.com — 0.2409
+- goldwiper.com — 0.2375
+- goldreuse.com — 0.2334
+- goldenroed.com — 0.2309
+- goldentill.com — 0.2296
+- goldenviza.com — 0.2286
+- goldenkerr.com — 0.2283
+- goldhamzzi.com — 0.2234
+- goldengooze.com — 0.2212
+- shopsnshop.com — 0.2135
 - ushinestore.com — 0.2133
-- shopsnshop.com — 0.2131
-- goldflirtee.com — 0.2124
+- goldflirtee.com — 0.2122
 - aivideoslop.com — 0.2122
-- goldstrader.com — 0.2118
-- goldpointsb.com — 0.203
+- goldstrader.com — 0.2116
+- goldpointsb.com — 0.2028
 - aivideotitan.com — 0.1902
