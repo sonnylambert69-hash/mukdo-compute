@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-20T03:23:16.764519+00:00
+# Dropped-domain scan — 2026-12-20T11:31:59.943204+00:00
 
-Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest shard 30.3s. Backend: tfidf.
+Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 27.3s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- zhxvideo.com — 85/100
-- waoshops.com — 85/100
-- wakishop.com — 85/100
-- veyoshop.com — 85/100
-- tudushop.com — 85/100
-- storered.com — 85/100
-- storerco.com — 85/100
-- storelan.com — 85/100
-- storeacp.com — 85/100
-- shopzala.com — 85/100
-- shopkoco.com — 85/100
-- shopfizu.com — 85/100
-- shopeway.com — 85/100
-- rmvideos.com — 85/100
-- nerushop.com — 85/100
-- laloshop.com — 85/100
-- jirashop.com — 85/100
-- jesoshop.com — 85/100
-- gitegob.com — 85/100
-- ezastore.com — 85/100
+- golduc.com — 90/100
+- videokub.com — 85/100
+- uzjclear.com — 85/100
+- urustore.com — 85/100
+- ubatshop.com — 85/100
+- tiolshop.com — 85/100
+- shopyeye.com — 85/100
+- shopuofl.com — 85/100
+- shopoai.com — 85/100
+- shopmyai.com — 85/100
+- shopimar.com — 85/100
+- quapshop.com — 85/100
+- kuoshop.com — 85/100
+- jaeshop.com — 85/100
+- hishopik.com — 85/100
+- ertashop.com — 85/100
+- enzashop.com — 85/100
+- bohstore.com — 85/100
+- baveshop.com — 85/100
+- avoxshop.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businesstw.com — 0.7062
-- sabbusiness.com — 0.5706
-- goldcta.com — 0.3167
-- goldensm.com — 0.287
-- goldysoin.com — 0.2627
-- goldechile.com — 0.2612
-- goldendist.com — 0.2589
-- goldenliv.com — 0.2572
-- goldcellcom.com — 0.2507
-- goldengenss.com — 0.2495
-- aibetgold.com — 0.2464
-- goldieloks.com — 0.2446
-- goldengarms.com — 0.2444
-- goldedibles.com — 0.2425
-- goldyelloy.com — 0.2405
-- goldfatloss.com — 0.2381
-- goldbewsvy.com — 0.2366
-- goldlinkage.com — 0.2359
-- goldfinchtz.com — 0.2304
-- itnineshop.com — 0.2107
+- ubebusiness.com — 0.5678
+- jclbusiness.com — 0.564
+- golduc.com — 0.2867
+- goldlaaa.com — 0.248
+- goldenhzn.com — 0.2412
+- goldwiper.com — 0.2377
+- goldreuse.com — 0.2337
+- goldenroed.com — 0.2311
+- goldentill.com — 0.2298
+- goldenviza.com — 0.2288
+- goldenkerr.com — 0.2286
+- goldhamzzi.com — 0.2236
+- goldengooze.com — 0.2214
+- ushinestore.com — 0.2133
+- shopsnshop.com — 0.2131
+- goldflirtee.com — 0.2124
+- aivideoslop.com — 0.2122
+- goldstrader.com — 0.2118
+- goldpointsb.com — 0.203
+- aivideotitan.com — 0.1902
