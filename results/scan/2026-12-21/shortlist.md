@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-21T03:43:28.610915+00:00
+# Dropped-domain scan — 2026-12-21T14:02:58.852844+00:00
 
-Checked 400 names across 4 shards: 393 available, 7 taken, 0 unknown. Slowest shard 27.9s. Backend: tfidf.
+Checked 400 names across 4 shards: 396 available, 4 taken, 0 unknown. Slowest shard 29.8s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- golduc.com — 90/100
-- videokub.com — 85/100
-- uzjclear.com — 85/100
-- urustore.com — 85/100
-- ubatshop.com — 85/100
-- tiolshop.com — 85/100
-- shopyeye.com — 85/100
-- shopuofl.com — 85/100
-- shopoai.com — 85/100
-- shopmyai.com — 85/100
-- shopimar.com — 85/100
-- quapshop.com — 85/100
-- kuoshop.com — 85/100
-- jaeshop.com — 85/100
-- hishopik.com — 85/100
-- ertashop.com — 85/100
-- enzashop.com — 85/100
-- bohstore.com — 85/100
-- baveshop.com — 85/100
-- avoxshop.com — 85/100
+- yajstore.com — 85/100
+- vnaeshop.com — 85/100
+- vagashop.com — 85/100
+- storekum.com — 85/100
+- shopsuna.com — 85/100
+- shopnuko.com — 85/100
+- shopfeli.com — 85/100
+- shopegem.com — 85/100
+- rckvideo.com — 85/100
+- razoshop.com — 85/100
+- qazstore.com — 85/100
+- ototshop.com — 85/100
+- osclear.com — 85/100
+- ojenshop.com — 85/100
+- oathgold.com — 85/100
+- molushop.com — 85/100
+- kyovideo.com — 85/100
+- kishopon.com — 85/100
+- ivjstore.com — 85/100
+- iglstore.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- ubebusiness.com — 0.5678
-- jclbusiness.com — 0.5639
-- golduc.com — 0.2862
-- goldlaaa.com — 0.2475
-- goldenhzn.com — 0.2407
-- goldwiper.com — 0.2372
-- goldreuse.com — 0.2332
-- goldenroed.com — 0.2307
-- goldentill.com — 0.2294
-- goldenviza.com — 0.2284
-- goldenkerr.com — 0.2281
-- goldhamzzi.com — 0.2232
-- goldengooze.com — 0.221
-- shopsnshop.com — 0.214
-- ushinestore.com — 0.2133
-- aivideoslop.com — 0.2121
-- goldflirtee.com — 0.212
-- goldstrader.com — 0.2114
-- goldpointsb.com — 0.2026
-- aivideotitan.com — 0.1902
+- businessfai.com — 0.643
+- plpbusiness.com — 0.5538
+- fpsbusiness.com — 0.5474
+- goldyea.com — 0.3531
+- goldaed.com — 0.3506
+- goldsbond.com — 0.3021
+- goldfermg.com — 0.2893
+- goldtoptan.com — 0.2837
+- goldilinks.com — 0.2827
+- goldleafmm.com — 0.2826
+- goldenducat.com — 0.2792
+- goldandoats.com — 0.2729
+- goldmindlab.com — 0.2652
+- aisystore.com — 0.237
+- tgoldshop.com — 0.2355
+- aigamstore.com — 0.2153
+- wjsgold.com — 0.2079
+- aivideotx.com — 0.196
+- usdgolds.com — 0.1949
+- oathgold.com — 0.1939
