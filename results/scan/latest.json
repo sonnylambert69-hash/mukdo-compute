@@ -1,12 +1,12 @@
 {
- "run_utc": "2026-12-21T14:02:58.852844+00:00",
+ "run_utc": "2026-12-21T23:59:55.354757+00:00",
  "label": "dropped-domain-scan",
  "shards": 4,
  "total": 400,
- "available": 396,
- "taken": 4,
+ "available": 394,
+ "taken": 6,
  "unknown": 0,
- "slowest_shard_s": 29.75,
+ "slowest_shard_s": 30.61,
  "results": [
   {
    "domain": "abyadshop.com",
@@ -14,7 +14,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.621216+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.477485+00:00"
   },
   {
    "domain": "afamstore.com",
@@ -22,7 +22,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.671971+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.722829+00:00"
   },
   {
    "domain": "afiabdshop.com",
@@ -30,7 +30,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.136483+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.530612+00:00"
   },
   {
    "domain": "aigamstore.com",
@@ -38,7 +38,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.178219+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.714525+00:00"
   },
   {
    "domain": "aisystore.com",
@@ -46,7 +46,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.432947+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.660056+00:00"
   },
   {
    "domain": "aivideostx.com",
@@ -54,7 +54,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.138605+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.838614+00:00"
   },
   {
    "domain": "aivideotx.com",
@@ -62,7 +62,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.599826+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.516348+00:00"
   },
   {
    "domain": "ajeshoppers.com",
@@ -70,7 +70,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.467826+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.359910+00:00"
   },
   {
    "domain": "akborishop.com",
@@ -78,7 +78,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.178583+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.328353+00:00"
   },
   {
    "domain": "akstoresci.com",
@@ -86,7 +86,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.391015+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.763373+00:00"
   },
   {
    "domain": "aldohastore.com",
@@ -94,7 +94,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.490501+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.430605+00:00"
   },
   {
    "domain": "algopatch.com",
@@ -102,7 +102,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.941266+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.802886+00:00"
   },
   {
    "domain": "alokoshop.com",
@@ -110,7 +110,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.944501+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.969513+00:00"
   },
   {
    "domain": "alopetshop.com",
@@ -118,7 +118,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.393815+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.985353+00:00"
   },
   {
    "domain": "arrowsshop.com",
@@ -126,7 +126,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.459389+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.112664+00:00"
   },
   {
    "domain": "artshopweb.com",
@@ -134,7 +134,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.450838+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.568127+00:00"
   },
   {
    "domain": "ashstorepk.com",
@@ -142,7 +142,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.649240+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.110542+00:00"
   },
   {
    "domain": "asopstore.com",
@@ -150,7 +150,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.643163+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.010898+00:00"
   },
   {
    "domain": "atlasdro.com",
@@ -158,7 +158,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:13.366530+00:00"
+   "checked_at_utc": "2026-12-21T23:59:07.858405+00:00"
   },
   {
    "domain": "atlasout.com",
@@ -166,7 +166,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.563657+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.527137+00:00"
   },
   {
    "domain": "ayoyeshop.com",
@@ -174,7 +174,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.852100+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.850410+00:00"
   },
   {
    "domain": "azshopnet.com",
@@ -182,7 +182,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.213947+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.074788+00:00"
   },
   {
    "domain": "babygshops.com",
@@ -190,7 +190,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.605798+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.256815+00:00"
   },
   {
    "domain": "bbrowstore.com",
@@ -198,7 +198,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.733647+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.433363+00:00"
   },
   {
    "domain": "bimaxstore.com",
@@ -206,7 +206,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.744594+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.916248+00:00"
   },
   {
    "domain": "blkstastore.com",
@@ -214,7 +214,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.136719+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.952612+00:00"
   },
   {
    "domain": "bmotionshop.com",
@@ -222,7 +222,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.938264+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.576869+00:00"
   },
   {
    "domain": "bobsartshop.com",
@@ -230,7 +230,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.739816+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.681084+00:00"
   },
   {
    "domain": "bookshoping.com",
@@ -238,7 +238,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.737393+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.661877+00:00"
   },
   {
    "domain": "boxstorez.com",
@@ -246,7 +246,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.217971+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.314730+00:00"
   },
   {
    "domain": "brainaxzone.com",
@@ -254,7 +254,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.345693+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.199058+00:00"
   },
   {
    "domain": "brainconvex.com",
@@ -262,7 +262,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.189947+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.850185+00:00"
   },
   {
    "domain": "braindryer.com",
@@ -270,7 +270,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.859875+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.458363+00:00"
   },
   {
    "domain": "brainupsa.com",
@@ -278,7 +278,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.898735+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.256998+00:00"
   },
   {
    "domain": "brozzshop.com",
@@ -286,7 +286,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.063340+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.124314+00:00"
   },
   {
    "domain": "brpayshop.com",
@@ -294,7 +294,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.535247+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.395733+00:00"
   },
   {
    "domain": "bunayyashop.com",
@@ -302,7 +302,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.012601+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.001876+00:00"
   },
   {
    "domain": "businessfai.com",
@@ -310,7 +310,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.969105+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.011227+00:00"
   },
   {
    "domain": "buyforshop.com",
@@ -318,7 +318,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.861851+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.579889+00:00"
   },
   {
    "domain": "camonstore.com",
@@ -326,7 +326,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.007429+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.705967+00:00"
   },
   {
    "domain": "cbfansstore.com",
@@ -334,7 +334,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.555947+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.552450+00:00"
   },
   {
    "domain": "chalastore.com",
@@ -342,7 +342,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.018043+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.265362+00:00"
   },
   {
    "domain": "chronoxshop.com",
@@ -350,7 +350,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.443855+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.171120+00:00"
   },
   {
    "domain": "clearaglow.com",
@@ -358,7 +358,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.070897+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.694184+00:00"
   },
   {
    "domain": "clearlumin.com",
@@ -366,7 +366,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.074905+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.908400+00:00"
   },
   {
    "domain": "clearsccore.com",
@@ -374,7 +374,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.285730+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.323189+00:00"
   },
   {
    "domain": "clickshopiq.com",
@@ -382,7 +382,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.242284+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.257191+00:00"
   },
   {
    "domain": "clowestore.com",
@@ -390,7 +390,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.329307+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.030623+00:00"
   },
   {
    "domain": "coingoldy.com",
@@ -398,7 +398,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.450918+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.663927+00:00"
   },
   {
    "domain": "condstore.com",
@@ -406,7 +406,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.106434+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.493313+00:00"
   },
   {
    "domain": "crazyshoppy.com",
@@ -414,7 +414,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.765526+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.801542+00:00"
   },
   {
    "domain": "cybershopx.com",
@@ -422,7 +422,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.311911+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.496127+00:00"
   },
   {
    "domain": "daillystore.com",
@@ -430,7 +430,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.662423+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.442792+00:00"
   },
   {
    "domain": "dalaestore.com",
@@ -438,7 +438,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.339669+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.943237+00:00"
   },
   {
    "domain": "defyvideos.com",
@@ -446,7 +446,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.286737+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.229057+00:00"
   },
   {
    "domain": "descorstore.com",
@@ -454,7 +454,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.608915+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.644070+00:00"
   },
   {
    "domain": "devinaspam.com",
@@ -462,7 +462,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.605028+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.352334+00:00"
   },
   {
    "domain": "diapatshop.com",
@@ -470,7 +470,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.591889+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.841567+00:00"
   },
   {
    "domain": "diapatstore.com",
@@ -478,7 +478,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.514534+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.489661+00:00"
   },
   {
    "domain": "diavyshop.com",
@@ -486,7 +486,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.274180+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.395927+00:00"
   },
   {
    "domain": "digitechcom.com",
@@ -494,7 +494,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.975841+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.035626+00:00"
   },
   {
    "domain": "discshoppro.com",
@@ -502,7 +502,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.914730+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.716248+00:00"
   },
   {
    "domain": "donorsstore.com",
@@ -510,7 +510,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.929743+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.964933+00:00"
   },
   {
    "domain": "ecshopsme.com",
@@ -518,7 +518,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.810414+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.717071+00:00"
   },
   {
    "domain": "eezystore.com",
@@ -526,7 +526,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.697776+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.011674+00:00"
   },
   {
    "domain": "ekcstore.com",
@@ -534,7 +534,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.148047+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.864426+00:00"
   },
   {
    "domain": "elitehkshop.com",
@@ -542,7 +542,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.807067+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.730755+00:00"
   },
   {
    "domain": "elnecostore.com",
@@ -550,7 +550,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.185591+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.384677+00:00"
   },
   {
    "domain": "elvarostore.com",
@@ -558,7 +558,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.125184+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.035674+00:00"
   },
   {
    "domain": "endostoremx.com",
@@ -566,7 +566,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:36.203218+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.238288+00:00"
   },
   {
    "domain": "endrixshop.com",
@@ -574,7 +574,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.596542+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.184065+00:00"
   },
   {
    "domain": "eshopdemos.com",
@@ -582,15 +582,15 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.499475+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.548638+00:00"
   },
   {
    "domain": "eshopefy.com",
    "drop_utc": "2026-12-20 12:06:55",
    "drop_local": "2026-12-20 07:06 EST",
-   "status": "available",
+   "status": "taken",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.628038+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.300027+00:00"
   },
   {
    "domain": "eshopsaja.com",
@@ -598,7 +598,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.316911+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.734452+00:00"
   },
   {
    "domain": "eshopyun.com",
@@ -606,7 +606,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "taken",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:13.635830+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.204867+00:00"
   },
   {
    "domain": "estorespace.com",
@@ -614,7 +614,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.039468+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.979944+00:00"
   },
   {
    "domain": "etynshop.com",
@@ -622,7 +622,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.817345+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.800935+00:00"
   },
   {
    "domain": "eveershop.com",
@@ -630,7 +630,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.484929+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.718015+00:00"
   },
   {
    "domain": "everfitshop.com",
@@ -638,7 +638,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.395550+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.731353+00:00"
   },
   {
    "domain": "evoeshopora.com",
@@ -646,7 +646,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.343432+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.355255+00:00"
   },
   {
    "domain": "famirashopp.com",
@@ -654,7 +654,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:36.476539+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.559913+00:00"
   },
   {
    "domain": "fashishop.com",
@@ -662,7 +662,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.137414+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.038701+00:00"
   },
   {
    "domain": "fasonstore.com",
@@ -670,7 +670,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.876829+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.673576+00:00"
   },
   {
    "domain": "fineboyshop.com",
@@ -678,7 +678,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.320817+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.212408+00:00"
   },
   {
    "domain": "foshops.com",
@@ -686,7 +686,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:13.676188+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.244078+00:00"
   },
   {
    "domain": "fpsbusiness.com",
@@ -694,7 +694,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.606062+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.085481+00:00"
   },
   {
    "domain": "frenozshop.com",
@@ -702,7 +702,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.877555+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.073456+00:00"
   },
   {
    "domain": "fridashopit.com",
@@ -710,7 +710,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.560250+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.677027+00:00"
   },
   {
    "domain": "frutashop.com",
@@ -718,7 +718,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.943695+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.360356+00:00"
   },
   {
    "domain": "funguyzshop.com",
@@ -726,7 +726,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:36.796790+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.880184+00:00"
   },
   {
    "domain": "furfreeshop.com",
@@ -734,7 +734,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.592636+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.557723+00:00"
   },
   {
    "domain": "fyndsshop.com",
@@ -742,7 +742,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.527603+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.974425+00:00"
   },
   {
    "domain": "gemstopshop.com",
@@ -750,7 +750,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.875055+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.326854+00:00"
   },
   {
    "domain": "gkmegastore.com",
@@ -758,7 +758,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.787301+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.998090+00:00"
   },
   {
    "domain": "glowbdshop.com",
@@ -766,7 +766,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.853523+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.540863+00:00"
   },
   {
    "domain": "glowbrainer.com",
@@ -774,7 +774,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:37.116954+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.200810+00:00"
   },
   {
    "domain": "goglowshop.com",
@@ -782,7 +782,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.751012+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.875111+00:00"
   },
   {
    "domain": "goldaed.com",
@@ -790,7 +790,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:13.960268+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.577631+00:00"
   },
   {
    "domain": "goldandoats.com",
@@ -798,7 +798,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.825249+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.798940+00:00"
   },
   {
    "domain": "goldenducat.com",
@@ -806,7 +806,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.085437+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.680569+00:00"
   },
   {
    "domain": "goldfermg.com",
@@ -814,7 +814,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.700261+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.991058+00:00"
   },
   {
    "domain": "goldilinks.com",
@@ -822,7 +822,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.197274+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.947286+00:00"
   },
   {
    "domain": "goldladlepa.com",
@@ -830,7 +830,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "taken",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.007016+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.319110+00:00"
   },
   {
    "domain": "goldleafmm.com",
@@ -838,7 +838,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.153759+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.305287+00:00"
   },
   {
    "domain": "goldmindlab.com",
@@ -846,7 +846,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:37.440185+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.521836+00:00"
   },
   {
    "domain": "goldsbond.com",
@@ -854,7 +854,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.460445+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.312859+00:00"
   },
   {
    "domain": "goldtoptan.com",
@@ -862,7 +862,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.111088+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.785954+00:00"
   },
   {
    "domain": "goldyea.com",
@@ -870,7 +870,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:13.627005+00:00"
+   "checked_at_utc": "2026-12-21T23:59:07.122623+00:00"
   },
   {
    "domain": "goshophil.com",
@@ -878,7 +878,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.216325+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.592425+00:00"
   },
   {
    "domain": "goshopswag.com",
@@ -886,7 +886,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.004754+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.195830+00:00"
   },
   {
    "domain": "habbastore.com",
@@ -894,7 +894,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.472181+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.269489+00:00"
   },
   {
    "domain": "hanlastore.com",
@@ -902,7 +902,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.427714+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.544966+00:00"
   },
   {
    "domain": "hazeshops.com",
@@ -910,7 +910,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.785649+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.323677+00:00"
   },
   {
    "domain": "hazestores.com",
@@ -918,7 +918,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.320578+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.031932+00:00"
   },
   {
    "domain": "healioshop.com",
@@ -926,7 +926,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.215642+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.471304+00:00"
   },
   {
    "domain": "heapbrain.com",
@@ -934,7 +934,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.912340+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.264726+00:00"
   },
   {
    "domain": "hessshop.com",
@@ -942,7 +942,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.421629+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.185868+00:00"
   },
   {
    "domain": "hhoccsstore.com",
@@ -950,7 +950,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.072649+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.149185+00:00"
   },
   {
    "domain": "hiclearstep.com",
@@ -958,7 +958,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.342317+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.924611+00:00"
   },
   {
    "domain": "hmtshop.com",
@@ -966,7 +966,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:12.690907+00:00"
+   "checked_at_utc": "2026-12-21T23:59:06.927486+00:00"
   },
   {
    "domain": "hmvvideo.com",
@@ -974,7 +974,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.920894+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.645834+00:00"
   },
   {
    "domain": "honeyxshop.com",
@@ -982,7 +982,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.746481+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.593531+00:00"
   },
   {
    "domain": "idecstore.com",
@@ -990,7 +990,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.780684+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.634122+00:00"
   },
   {
    "domain": "idershop.com",
@@ -998,7 +998,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:13.845325+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.450105+00:00"
   },
   {
    "domain": "idjdshop.com",
@@ -1006,7 +1006,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.068490+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.120409+00:00"
   },
   {
    "domain": "iglstore.com",
@@ -1014,7 +1014,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.693858+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.507724+00:00"
   },
   {
    "domain": "igobuyshop.com",
@@ -1022,7 +1022,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.673149+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.792068+00:00"
   },
   {
    "domain": "inksavyshop.com",
@@ -1030,7 +1030,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.259871+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.640561+00:00"
   },
   {
    "domain": "iranistoree.com",
@@ -1038,7 +1038,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:37.760563+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.794419+00:00"
   },
   {
    "domain": "ishopminx.com",
@@ -1046,7 +1046,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.489442+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.825261+00:00"
   },
   {
    "domain": "issagostore.com",
@@ -1054,7 +1054,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.306832+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.499668+00:00"
   },
   {
    "domain": "itshopbest.com",
@@ -1062,7 +1062,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.591015+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.377952+00:00"
   },
   {
    "domain": "ivideoi.com",
@@ -1070,7 +1070,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:13.928326+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.564141+00:00"
   },
   {
    "domain": "ivjstore.com",
@@ -1078,7 +1078,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.194811+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.887479+00:00"
   },
   {
    "domain": "janokstores.com",
@@ -1086,7 +1086,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.597827+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.162455+00:00"
   },
   {
    "domain": "jimarstore.com",
@@ -1094,7 +1094,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.468902+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.743893+00:00"
   },
   {
    "domain": "jlstoress.com",
@@ -1102,7 +1102,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.048289+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.673397+00:00"
   },
   {
    "domain": "jshwshop.com",
@@ -1110,7 +1110,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.101612+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.799830+00:00"
   },
   {
    "domain": "juanjostore.com",
@@ -1118,7 +1118,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.470418+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.913963+00:00"
   },
   {
    "domain": "junnostore.com",
@@ -1126,7 +1126,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.017394+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.914449+00:00"
   },
   {
    "domain": "juststoreel.com",
@@ -1134,7 +1134,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:38.080218+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.068431+00:00"
   },
   {
    "domain": "kautivashop.com",
@@ -1142,7 +1142,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.589749+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.847962+00:00"
   },
   {
    "domain": "kbrainx.com",
@@ -1150,7 +1150,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.280881+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.899299+00:00"
   },
   {
    "domain": "kccteamshop.com",
@@ -1158,7 +1158,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.875494+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.396296+00:00"
   },
   {
    "domain": "keystoree.com",
@@ -1166,7 +1166,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.170371+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.586328+00:00"
   },
   {
    "domain": "kimgshop.com",
@@ -1174,7 +1174,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.279307+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.441813+00:00"
   },
   {
    "domain": "kishopon.com",
@@ -1182,7 +1182,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.968778+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.780887+00:00"
   },
   {
    "domain": "knevashop.com",
@@ -1190,7 +1190,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.054506+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.905821+00:00"
   },
   {
    "domain": "knexstore.com",
@@ -1198,7 +1198,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.762853+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.170255+00:00"
   },
   {
    "domain": "kyovideo.com",
@@ -1206,7 +1206,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.443091+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.134949+00:00"
   },
   {
    "domain": "labsrstore.com",
@@ -1214,7 +1214,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.905817+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.024409+00:00"
   },
   {
    "domain": "lacombeshop.com",
@@ -1222,7 +1222,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.681451+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.184157+00:00"
   },
   {
    "domain": "laranjoshop.com",
@@ -1230,7 +1230,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:38.353583+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.388339+00:00"
   },
   {
    "domain": "lcvstore.com",
@@ -1238,7 +1238,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.311363+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.046720+00:00"
   },
   {
    "domain": "leevyshop.com",
@@ -1246,7 +1246,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.306158+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.919668+00:00"
   },
   {
    "domain": "liamoshop.com",
@@ -1254,7 +1254,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.422255+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.859971+00:00"
   },
   {
    "domain": "lommastore.com",
@@ -1262,7 +1262,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.848016+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.634794+00:00"
   },
   {
    "domain": "loshopp.com",
@@ -1270,7 +1270,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:13.914355+00:00"
+   "checked_at_utc": "2026-12-21T23:59:07.473740+00:00"
   },
   {
    "domain": "lumpatches.com",
@@ -1278,7 +1278,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.723079+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.019328+00:00"
   },
   {
    "domain": "lynsshop.com",
@@ -1286,7 +1286,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.530951+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.767840+00:00"
   },
   {
    "domain": "magnumgoldx.com",
@@ -1294,7 +1294,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.822443+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.194853+00:00"
   },
   {
    "domain": "mariyastore.com",
@@ -1302,7 +1302,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.129773+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.636005+00:00"
   },
   {
    "domain": "matsukshop.com",
@@ -1310,7 +1310,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.339746+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.235196+00:00"
   },
   {
    "domain": "maxishopi.com",
@@ -1318,7 +1318,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.377465+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.177394+00:00"
   },
   {
    "domain": "mcenshop.com",
@@ -1326,15 +1326,15 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.240248+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.101842+00:00"
   },
   {
    "domain": "mediagolden.com",
    "drop_utc": "2026-12-20 12:06:55",
    "drop_local": "2026-12-20 07:06 EST",
-   "status": "available",
+   "status": "taken",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.902210+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.456148+00:00"
   },
   {
    "domain": "memisshop.com",
@@ -1342,7 +1342,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.036769+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.513619+00:00"
   },
   {
    "domain": "metabrainx.com",
@@ -1350,7 +1350,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.183263+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.264920+00:00"
   },
   {
    "domain": "mhbstore.com",
@@ -1358,7 +1358,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.676012+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.367178+00:00"
   },
   {
    "domain": "milciastore.com",
@@ -1366,7 +1366,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:38.626246+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.708912+00:00"
   },
   {
    "domain": "mimoshopp.com",
@@ -1374,7 +1374,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.517104+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.170057+00:00"
   },
   {
    "domain": "mipopshop.com",
@@ -1382,7 +1382,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.675896+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.131462+00:00"
   },
   {
    "domain": "missbrainy.com",
@@ -1390,7 +1390,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.104934+00:00"
+   "checked_at_utc": "2026-12-21T23:59:21.875114+00:00"
   },
   {
    "domain": "mizelshop.com",
@@ -1398,7 +1398,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.650103+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.450489+00:00"
   },
   {
    "domain": "mldedustore.com",
@@ -1406,7 +1406,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.073167+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.543712+00:00"
   },
   {
    "domain": "modawstore.com",
@@ -1414,7 +1414,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.980436+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.340566+00:00"
   },
   {
    "domain": "molushop.com",
@@ -1422,7 +1422,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.520410+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.392896+00:00"
   },
   {
    "domain": "monroystore.com",
@@ -1430,7 +1430,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.397572+00:00"
+   "checked_at_utc": "2026-12-21T23:59:30.981937+00:00"
   },
   {
    "domain": "moothshop.com",
@@ -1438,7 +1438,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.290536+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.759460+00:00"
   },
   {
    "domain": "morvexstore.com",
@@ -1446,7 +1446,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.160342+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.728315+00:00"
   },
   {
    "domain": "movirashop.com",
@@ -1454,7 +1454,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.661093+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.557074+00:00"
   },
   {
    "domain": "movvishop.com",
@@ -1462,7 +1462,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.785327+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.407687+00:00"
   },
   {
    "domain": "mxcshop.com",
@@ -1470,7 +1470,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:12.901803+00:00"
+   "checked_at_utc": "2026-12-21T23:59:07.165591+00:00"
   },
   {
    "domain": "myhstore.com",
@@ -1478,7 +1478,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.783217+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.043125+00:00"
   },
   {
    "domain": "myjsbstore.com",
@@ -1486,7 +1486,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.415827+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.610153+00:00"
   },
   {
    "domain": "myklyneshop.com",
@@ -1494,7 +1494,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:38.898714+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.029776+00:00"
   },
   {
    "domain": "mymommyshop.com",
@@ -1502,7 +1502,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.353796+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.775435+00:00"
   },
   {
    "domain": "nafastore.com",
@@ -1510,15 +1510,15 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.926954+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.404367+00:00"
   },
   {
    "domain": "namastecc.com",
    "drop_utc": "2026-12-20 12:06:55",
    "drop_local": "2026-12-20 07:06 EST",
-   "status": "available",
+   "status": "taken",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.971211+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.723245+00:00"
   },
   {
    "domain": "naveastore.com",
@@ -1526,7 +1526,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.314924+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.125663+00:00"
   },
   {
    "domain": "nerixshop.com",
@@ -1534,7 +1534,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.522867+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.106441+00:00"
   },
   {
    "domain": "netroshop.com",
@@ -1542,7 +1542,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.042111+00:00"
+   "checked_at_utc": "2026-12-21T23:59:14.753211+00:00"
   },
   {
    "domain": "nexashopco.com",
@@ -1550,7 +1550,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.192559+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.661865+00:00"
   },
   {
    "domain": "nezisshop.com",
@@ -1558,7 +1558,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.137637+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.725162+00:00"
   },
   {
    "domain": "nibaostore.com",
@@ -1566,7 +1566,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.936442+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.878585+00:00"
   },
   {
    "domain": "nicanshop.com",
@@ -1574,7 +1574,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.244794+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.996659+00:00"
   },
   {
    "domain": "nolumashop.com",
@@ -1582,7 +1582,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.688072+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.953655+00:00"
   },
   {
    "domain": "novaireshop.com",
@@ -1590,7 +1590,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.654514+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.222925+00:00"
   },
   {
    "domain": "nzecigstore.com",
@@ -1598,7 +1598,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.369898+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.049449+00:00"
   },
   {
    "domain": "oathgold.com",
@@ -1606,7 +1606,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.562111+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.374482+00:00"
   },
   {
    "domain": "oceangoldco.com",
@@ -1614,7 +1614,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:39.219838+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.350588+00:00"
   },
   {
    "domain": "octmoonshop.com",
@@ -1622,7 +1622,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.647682+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.016526+00:00"
   },
   {
    "domain": "ohsurestore.com",
@@ -1630,7 +1630,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.865478+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.572951+00:00"
   },
   {
    "domain": "ojenshop.com",
@@ -1638,7 +1638,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.921711+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.611666+00:00"
   },
   {
    "domain": "olivyashop.com",
@@ -1646,7 +1646,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.583623+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.381497+00:00"
   },
   {
    "domain": "omovenstore.com",
@@ -1654,7 +1654,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.621305+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.383020+00:00"
   },
   {
    "domain": "onblueshop.com",
@@ -1662,7 +1662,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.410208+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.981070+00:00"
   },
   {
    "domain": "onfixshop.com",
@@ -1670,7 +1670,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.804763+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.352613+00:00"
   },
   {
    "domain": "onparvideo.com",
@@ -1678,7 +1678,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.259032+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.152471+00:00"
   },
   {
    "domain": "onpixstore.com",
@@ -1686,7 +1686,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.980375+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.193469+00:00"
   },
   {
    "domain": "orgitecht.com",
@@ -1694,7 +1694,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.311031+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.101664+00:00"
   },
   {
    "domain": "osclear.com",
@@ -1702,7 +1702,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.141057+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.886440+00:00"
   },
   {
    "domain": "ototshop.com",
@@ -1710,7 +1710,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.776483+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.746474+00:00"
   },
   {
    "domain": "oudeeshop.com",
@@ -1718,7 +1718,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.391448+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.047156+00:00"
   },
   {
    "domain": "patchheal.com",
@@ -1726,7 +1726,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.566570+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.268996+00:00"
   },
   {
    "domain": "pballshops.com",
@@ -1734,7 +1734,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.839950+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.726318+00:00"
   },
   {
    "domain": "peteamshop.com",
@@ -1742,7 +1742,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.628649+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.254857+00:00"
   },
   {
    "domain": "peylengshop.com",
@@ -1750,7 +1750,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:39.492200+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.671493+00:00"
   },
   {
    "domain": "playcoshop.com",
@@ -1758,7 +1758,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.580993+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.472536+00:00"
   },
   {
    "domain": "playystoree.com",
@@ -1766,7 +1766,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.921057+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.263581+00:00"
   },
   {
    "domain": "plpbusiness.com",
@@ -1774,7 +1774,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.075347+00:00"
+   "checked_at_utc": "2026-12-21T23:59:31.804586+00:00"
   },
   {
    "domain": "pnceshop.com",
@@ -1782,7 +1782,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.035055+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.365875+00:00"
   },
   {
    "domain": "poljoshop.com",
@@ -1790,7 +1790,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.081103+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.698677+00:00"
   },
   {
    "domain": "popyshopy.com",
@@ -1798,7 +1798,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.520987+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.347630+00:00"
   },
   {
    "domain": "pritishop.com",
@@ -1806,7 +1806,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.602028+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.369671+00:00"
   },
   {
    "domain": "prousashop.com",
@@ -1814,7 +1814,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.221547+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.440273+00:00"
   },
   {
    "domain": "prousastore.com",
@@ -1822,7 +1822,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.873819+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.705934+00:00"
   },
   {
    "domain": "psrdispatch.com",
@@ -1830,7 +1830,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:39.813783+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.945052+00:00"
   },
   {
    "domain": "pudinehshop.com",
@@ -1838,7 +1838,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:36.215456+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.496571+00:00"
   },
   {
    "domain": "puffshopbr.com",
@@ -1846,7 +1846,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.050075+00:00"
+   "checked_at_utc": "2026-12-21T23:59:22.966446+00:00"
   },
   {
    "domain": "purewowshop.com",
@@ -1854,7 +1854,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.284779+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.148290+00:00"
   },
   {
    "domain": "puzzlshop.com",
@@ -1862,7 +1862,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.888135+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.591812+00:00"
   },
   {
    "domain": "qazstore.com",
@@ -1870,7 +1870,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.836406+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.646876+00:00"
   },
   {
    "domain": "qiuqiushop.com",
@@ -1878,7 +1878,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.880491+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.577116+00:00"
   },
   {
    "domain": "qrvideomsg.com",
@@ -1886,7 +1886,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.855538+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.745896+00:00"
   },
   {
    "domain": "raastores.com",
@@ -1894,7 +1894,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.313672+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.945182+00:00"
   },
   {
    "domain": "ratingvideo.com",
@@ -1902,7 +1902,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.088440+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.033752+00:00"
   },
   {
    "domain": "rawastoresa.com",
@@ -1910,7 +1910,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:40.086451+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.217050+00:00"
   },
   {
    "domain": "rawnakstore.com",
@@ -1918,7 +1918,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:36.489615+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.736705+00:00"
   },
   {
    "domain": "rayitostore.com",
@@ -1926,7 +1926,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.540121+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.394295+00:00"
   },
   {
    "domain": "razoshop.com",
@@ -1934,7 +1934,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.154026+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.964695+00:00"
   },
   {
    "domain": "rckvideo.com",
@@ -1942,7 +1942,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.032489+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.998867+00:00"
   },
   {
    "domain": "renneshop.com",
@@ -1950,7 +1950,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:19.790080+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.581311+00:00"
   },
   {
    "domain": "reyevshop.com",
@@ -1958,7 +1958,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.855635+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.643260+00:00"
   },
   {
    "domain": "ridebrained.com",
@@ -1966,7 +1966,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.300447+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.308724+00:00"
   },
   {
    "domain": "roxelshop.com",
@@ -1974,7 +1974,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.208917+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.864374+00:00"
   },
   {
    "domain": "rupaligold.com",
@@ -1982,7 +1982,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.455571+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.786927+00:00"
   },
   {
    "domain": "rustiqshop.com",
@@ -1990,7 +1990,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.306970+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.202997+00:00"
   },
   {
    "domain": "ruthiestore.com",
@@ -1998,7 +1998,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:40.362245+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.538191+00:00"
   },
   {
    "domain": "rwaworkshop.com",
@@ -2006,7 +2006,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:36.761973+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.084030+00:00"
   },
   {
    "domain": "saadstoree.com",
@@ -2014,7 +2014,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.092065+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.903010+00:00"
   },
   {
    "domain": "scsshopping.com",
@@ -2022,7 +2022,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.796942+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.749657+00:00"
   },
   {
    "domain": "sendaistore.com",
@@ -2030,7 +2030,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.514906+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.632539+00:00"
   },
   {
    "domain": "sexshoppro.com",
@@ -2038,7 +2038,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.126797+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.067546+00:00"
   },
   {
    "domain": "shahestore.com",
@@ -2046,7 +2046,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.696903+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.133173+00:00"
   },
   {
    "domain": "shapinashop.com",
@@ -2054,7 +2054,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:40.684690+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.858555+00:00"
   },
   {
    "domain": "shewolfshop.com",
@@ -2062,7 +2062,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:37.034312+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.325048+00:00"
   },
   {
    "domain": "shizaishop.com",
@@ -2070,7 +2070,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.515731+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.550676+00:00"
   },
   {
    "domain": "shopalcheme.com",
@@ -2078,7 +2078,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.053422+00:00"
+   "checked_at_utc": "2026-12-21T23:59:32.998333+00:00"
   },
   {
    "domain": "shopaqualis.com",
@@ -2086,7 +2086,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.727634+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.952173+00:00"
   },
   {
    "domain": "shopasy.com",
@@ -2094,7 +2094,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.603389+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.222357+00:00"
   },
   {
    "domain": "shopatglam.com",
@@ -2102,7 +2102,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.304305+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.222986+00:00"
   },
   {
    "domain": "shopatroohi.com",
@@ -2110,7 +2110,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:40.957542+00:00"
+   "checked_at_utc": "2026-12-21T23:59:36.179702+00:00"
   },
   {
    "domain": "shopaverix.com",
@@ -2118,7 +2118,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.448948+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.388894+00:00"
   },
   {
    "domain": "shopbagaloo.com",
@@ -2126,7 +2126,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:37.266589+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.557549+00:00"
   },
   {
    "domain": "shopcarried.com",
@@ -2134,7 +2134,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.263659+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.243453+00:00"
   },
   {
    "domain": "shopcorelo.com",
@@ -2142,7 +2142,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.969288+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.365963+00:00"
   },
   {
    "domain": "shopdavies.com",
@@ -2150,7 +2150,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.726548+00:00"
+   "checked_at_utc": "2026-12-21T23:59:23.898040+00:00"
   },
   {
    "domain": "shopdetach.com",
@@ -2158,7 +2158,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.517550+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.500246+00:00"
   },
   {
    "domain": "shopduben.com",
@@ -2166,7 +2166,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.554641+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.292316+00:00"
   },
   {
    "domain": "shopegem.com",
@@ -2174,7 +2174,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.246469+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.688040+00:00"
   },
   {
    "domain": "shopelarion.com",
@@ -2182,7 +2182,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.938752+00:00"
+   "checked_at_utc": "2026-12-21T23:59:36.225398+00:00"
   },
   {
    "domain": "shopelearn.com",
@@ -2190,7 +2190,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.722539+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.660829+00:00"
   },
   {
    "domain": "shoperry.com",
@@ -2198,7 +2198,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.110466+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.920412+00:00"
   },
   {
    "domain": "shopevoquea.com",
@@ -2206,7 +2206,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:41.230618+00:00"
+   "checked_at_utc": "2026-12-21T23:59:36.451486+00:00"
   },
   {
    "domain": "shopezsave.com",
@@ -2214,7 +2214,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.210996+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.712931+00:00"
   },
   {
    "domain": "shopfeli.com",
@@ -2222,7 +2222,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.386740+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.310962+00:00"
   },
   {
    "domain": "shopforbeer.com",
@@ -2230,7 +2230,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:37.511656+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.797929+00:00"
   },
   {
    "domain": "shopfromfar.com",
@@ -2238,7 +2238,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.472398+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.599781+00:00"
   },
   {
    "domain": "shopgodgrl.com",
@@ -2246,7 +2246,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:26.942822+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.245035+00:00"
   },
   {
    "domain": "shopgodstar.com",
@@ -2254,7 +2254,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.149913+00:00"
+   "checked_at_utc": "2026-12-21T23:59:36.498457+00:00"
   },
   {
    "domain": "shopguinee.com",
@@ -2262,7 +2262,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.769624+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.822557+00:00"
   },
   {
    "domain": "shophaymi.com",
@@ -2270,7 +2270,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.047147+00:00"
+   "checked_at_utc": "2026-12-21T23:59:15.927465+00:00"
   },
   {
    "domain": "shopibgeek.com",
@@ -2278,7 +2278,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.044379+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.933160+00:00"
   },
   {
    "domain": "shopkkia.com",
@@ -2286,7 +2286,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.243165+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.244388+00:00"
   },
   {
    "domain": "shoplabeld.com",
@@ -2294,7 +2294,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.484505+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.060393+00:00"
   },
   {
    "domain": "shopluniva.com",
@@ -2302,7 +2302,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.151728+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.595754+00:00"
   },
   {
    "domain": "shoplyweb.com",
@@ -2310,7 +2310,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.106779+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.914746+00:00"
   },
   {
    "domain": "shopmebun.com",
@@ -2318,7 +2318,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.484183+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.187509+00:00"
   },
   {
    "domain": "shopmmcorpo.com",
@@ -2326,7 +2326,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:41.550645+00:00"
+   "checked_at_utc": "2026-12-21T23:59:36.772874+00:00"
   },
   {
    "domain": "shopmomira.com",
@@ -2334,7 +2334,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.022328+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.146431+00:00"
   },
   {
    "domain": "shopmontero.com",
@@ -2342,7 +2342,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:37.758197+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.140886+00:00"
   },
   {
    "domain": "shopmypix.com",
@@ -2350,7 +2350,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.849268+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.538743+00:00"
   },
   {
    "domain": "shopmysheds.com",
@@ -2358,7 +2358,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.680330+00:00"
+   "checked_at_utc": "2026-12-21T23:59:33.944315+00:00"
   },
   {
    "domain": "shopnexes.com",
@@ -2366,7 +2366,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.256463+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.173468+00:00"
   },
   {
    "domain": "shopnowfun.com",
@@ -2374,7 +2374,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.316276+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.254106+00:00"
   },
   {
    "domain": "shopnuko.com",
@@ -2382,7 +2382,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.497869+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.960063+00:00"
   },
   {
    "domain": "shopochoc.com",
@@ -2390,7 +2390,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.359212+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.236566+00:00"
   },
   {
    "domain": "shoposn.com",
@@ -2398,7 +2398,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.148348+00:00"
+   "checked_at_utc": "2026-12-21T23:59:07.706824+00:00"
   },
   {
    "domain": "shopphil.com",
@@ -2406,7 +2406,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.384202+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.241456+00:00"
   },
   {
    "domain": "shoppingdr.com",
@@ -2414,7 +2414,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.756154+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.307487+00:00"
   },
   {
    "domain": "shoprawr.com",
@@ -2422,7 +2422,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.668775+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.657373+00:00"
   },
   {
    "domain": "shopsiply.com",
@@ -2430,7 +2430,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.757916+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.462404+00:00"
   },
   {
    "domain": "shopsmix.com",
@@ -2438,7 +2438,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.499951+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.592269+00:00"
   },
   {
    "domain": "shopsstock.com",
@@ -2446,7 +2446,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.420695+00:00"
+   "checked_at_utc": "2026-12-21T23:59:24.841170+00:00"
   },
   {
    "domain": "shopstrust.com",
@@ -2454,7 +2454,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.235195+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.417803+00:00"
   },
   {
    "domain": "shopsuna.com",
@@ -2462,7 +2462,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.750635+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.280527+00:00"
   },
   {
    "domain": "shopsurkh.com",
@@ -2470,7 +2470,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.121520+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.884913+00:00"
   },
   {
    "domain": "shopteasel.com",
@@ -2478,7 +2478,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.588541+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.575625+00:00"
   },
   {
    "domain": "shopteslx.com",
@@ -2486,7 +2486,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.467611+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.420557+00:00"
   },
   {
    "domain": "shoptrimira.com",
@@ -2494,7 +2494,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.360718+00:00"
+   "checked_at_utc": "2026-12-21T23:59:36.772704+00:00"
   },
   {
    "domain": "shopvantura.com",
@@ -2502,7 +2502,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:41.871074+00:00"
+   "checked_at_utc": "2026-12-21T23:59:37.094217+00:00"
   },
   {
    "domain": "shopvelenza.com",
@@ -2510,7 +2510,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:38.005990+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.485989+00:00"
   },
   {
    "domain": "shopvenami.com",
@@ -2518,7 +2518,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.029696+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.652135+00:00"
   },
   {
    "domain": "shopvirtude.com",
@@ -2526,7 +2526,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.936834+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.290777+00:00"
   },
   {
    "domain": "shopwaxbio.com",
@@ -2534,7 +2534,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.675746+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.072825+00:00"
   },
   {
    "domain": "shopwithbea.com",
@@ -2542,7 +2542,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.575305+00:00"
+   "checked_at_utc": "2026-12-21T23:59:37.097845+00:00"
   },
   {
    "domain": "shopymitra.com",
@@ -2550,7 +2550,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.487146+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.689295+00:00"
   },
   {
    "domain": "shopyomilo.com",
@@ -2558,15 +2558,15 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:32.860578+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.896669+00:00"
   },
   {
    "domain": "shopzirotti.com",
    "drop_utc": "2026-12-20 12:06:55",
    "drop_local": "2026-12-20 07:06 EST",
-   "status": "taken",
+   "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:42.192978+00:00"
+   "checked_at_utc": "2026-12-21T23:59:37.367474+00:00"
   },
   {
    "domain": "shtobeshope.com",
@@ -2574,7 +2574,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:38.278440+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.726053+00:00"
   },
   {
    "domain": "simpleshopp.com",
@@ -2582,7 +2582,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.145027+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.642847+00:00"
   },
   {
    "domain": "sinagshop.com",
@@ -2590,7 +2590,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.574089+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.562493+00:00"
   },
   {
    "domain": "snapshopfr.com",
@@ -2598,7 +2598,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.271750+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.899491+00:00"
   },
   {
    "domain": "snezedshop.com",
@@ -2606,7 +2606,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:27.944012+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.305999+00:00"
   },
   {
    "domain": "snixshop.com",
@@ -2614,7 +2614,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.705053+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.562968+00:00"
   },
   {
    "domain": "sokkorstore.com",
@@ -2622,7 +2622,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.838144+00:00"
+   "checked_at_utc": "2026-12-21T23:59:37.371652+00:00"
   },
   {
    "domain": "solixshop.com",
@@ -2630,7 +2630,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.030586+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.783329+00:00"
   },
   {
    "domain": "sonvoshop.com",
@@ -2638,7 +2638,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.394282+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.117607+00:00"
   },
   {
    "domain": "soraclear.com",
@@ -2646,7 +2646,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.678373+00:00"
+   "checked_at_utc": "2026-12-21T23:59:16.764912+00:00"
   },
   {
    "domain": "spamscat.com",
@@ -2654,7 +2654,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.910221+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.903500+00:00"
   },
   {
    "domain": "spexxshop.com",
@@ -2662,7 +2662,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.785326+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.881846+00:00"
   },
   {
    "domain": "spiavtoshop.com",
@@ -2670,7 +2670,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:42.464743+00:00"
+   "checked_at_utc": "2026-12-21T23:59:37.688331+00:00"
   },
   {
    "domain": "splitvideos.com",
@@ -2678,7 +2678,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:38.550973+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.958731+00:00"
   },
   {
    "domain": "starmanshop.com",
@@ -2686,7 +2686,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.354601+00:00"
+   "checked_at_utc": "2026-12-21T23:59:34.991480+00:00"
   },
   {
    "domain": "storedty.com",
@@ -2694,7 +2694,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.709718+00:00"
+   "checked_at_utc": "2026-12-21T23:59:10.938734+00:00"
   },
   {
    "domain": "storehomely.com",
@@ -2702,7 +2702,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:36.090836+00:00"
+   "checked_at_utc": "2026-12-21T23:59:37.644792+00:00"
   },
   {
    "domain": "storeitia.com",
@@ -2710,7 +2710,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.353443+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.056889+00:00"
   },
   {
    "domain": "storeitmi.com",
@@ -2718,7 +2718,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.667197+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.350353+00:00"
   },
   {
    "domain": "storeitnd.com",
@@ -2726,7 +2726,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:20.935871+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.009976+00:00"
   },
   {
    "domain": "storeitsd.com",
@@ -2734,7 +2734,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.997214+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.201665+00:00"
   },
   {
    "domain": "storeitwy.com",
@@ -2742,7 +2742,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.674454+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.329667+00:00"
   },
   {
    "domain": "storekum.com",
@@ -2750,7 +2750,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.963811+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.552726+00:00"
   },
   {
    "domain": "storemaxs.com",
@@ -2758,7 +2758,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.913579+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.596789+00:00"
   },
   {
    "domain": "storenava.com",
@@ -2766,7 +2766,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.144565+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.246693+00:00"
   },
   {
    "domain": "storerugs.com",
@@ -2774,7 +2774,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.251501+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.474663+00:00"
   },
   {
    "domain": "storeshoot.com",
@@ -2782,7 +2782,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.699197+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.962987+00:00"
   },
   {
    "domain": "storeshout.com",
@@ -2790,7 +2790,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.181784+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.170191+00:00"
   },
   {
    "domain": "sucareshop.com",
@@ -2798,7 +2798,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.503736+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.245200+00:00"
   },
   {
    "domain": "sungymshop.com",
@@ -2806,7 +2806,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.200894+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.651770+00:00"
   },
   {
    "domain": "supiashop.com",
@@ -2814,7 +2814,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:24.946209+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.602707+00:00"
   },
   {
    "domain": "swedesstore.com",
@@ -2822,7 +2822,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:42.789283+00:00"
+   "checked_at_utc": "2026-12-21T23:59:38.011357+00:00"
   },
   {
    "domain": "swiggygold.com",
@@ -2830,7 +2830,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.952168+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.284472+00:00"
   },
   {
    "domain": "swisshopin.com",
@@ -2838,7 +2838,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.503321+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.491272+00:00"
   },
   {
    "domain": "tabletshops.com",
@@ -2846,7 +2846,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:38.822976+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.198539+00:00"
   },
   {
    "domain": "tauroshops.com",
@@ -2854,7 +2854,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:30.778004+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.594177+00:00"
   },
   {
    "domain": "tenseshop.com",
@@ -2862,7 +2862,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.146578+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.945117+00:00"
   },
   {
    "domain": "tescoshopna.com",
@@ -2870,7 +2870,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.564677+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.340535+00:00"
   },
   {
    "domain": "tgoldshop.com",
@@ -2878,7 +2878,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.356018+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.591299+00:00"
   },
   {
    "domain": "theannstore.com",
@@ -2886,7 +2886,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:36.342596+00:00"
+   "checked_at_utc": "2026-12-21T23:59:37.964326+00:00"
   },
   {
    "domain": "theboreshop.com",
@@ -2894,7 +2894,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:43.115678+00:00"
+   "checked_at_utc": "2026-12-21T23:59:38.333720+00:00"
   },
   {
    "domain": "thestoretob.com",
@@ -2902,7 +2902,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:39.061324+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.430859+00:00"
   },
   {
    "domain": "topshopie.com",
@@ -2910,7 +2910,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.462727+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.796544+00:00"
   },
   {
    "domain": "troovestore.com",
@@ -2918,7 +2918,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:35.821756+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.582959+00:00"
   },
   {
    "domain": "trsatlas.com",
@@ -2926,7 +2926,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.026716+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.835196+00:00"
   },
   {
    "domain": "trumppatch.com",
@@ -2934,7 +2934,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.411776+00:00"
+   "checked_at_utc": "2026-12-21T23:59:25.998214+00:00"
   },
   {
    "domain": "truskinshop.com",
@@ -2942,7 +2942,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:36.594727+00:00"
+   "checked_at_utc": "2026-12-21T23:59:38.286020+00:00"
   },
   {
    "domain": "ttshoppro.com",
@@ -2950,7 +2950,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.270304+00:00"
+   "checked_at_utc": "2026-12-21T23:59:19.923294+00:00"
   },
   {
    "domain": "twopawsshop.com",
@@ -2958,7 +2958,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:43.388201+00:00"
+   "checked_at_utc": "2026-12-21T23:59:38.654281+00:00"
   },
   {
    "domain": "tzwshop.com",
@@ -2966,7 +2966,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:13.111042+00:00"
+   "checked_at_utc": "2026-12-21T23:59:07.511733+00:00"
   },
   {
    "domain": "uflazshop.com",
@@ -2974,7 +2974,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.391334+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.290187+00:00"
   },
   {
    "domain": "ukeepstore.com",
@@ -2982,7 +2982,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.206834+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.606747+00:00"
   },
   {
    "domain": "umcmedstore.com",
@@ -2990,7 +2990,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:39.333932+00:00"
+   "checked_at_utc": "2026-12-21T23:59:35.670949+00:00"
   },
   {
    "domain": "usdgolds.com",
@@ -2998,7 +2998,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.183089+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.143939+00:00"
   },
   {
    "domain": "vagashop.com",
@@ -3006,7 +3006,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:15.918586+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.179288+00:00"
   },
   {
    "domain": "vaibsstore.com",
@@ -3014,7 +3014,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:33.824735+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.812244+00:00"
   },
   {
    "domain": "verashops.com",
@@ -3022,7 +3022,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.611820+00:00"
+   "checked_at_utc": "2026-12-21T23:59:17.938860+00:00"
   },
   {
    "domain": "viaciashop.com",
@@ -3030,7 +3030,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "taken",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.010389+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.835435+00:00"
   },
   {
    "domain": "videosads.com",
@@ -3038,7 +3038,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.673608+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.068749+00:00"
   },
   {
    "domain": "vinshopp.com",
@@ -3046,7 +3046,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.177733+00:00"
+   "checked_at_utc": "2026-12-21T23:59:12.874210+00:00"
   },
   {
    "domain": "vnaeshop.com",
@@ -3054,7 +3054,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:18.349042+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.156589+00:00"
   },
   {
    "domain": "wafrashop.com",
@@ -3062,7 +3062,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.592459+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.243685+00:00"
   },
   {
    "domain": "wallasshop.com",
@@ -3070,7 +3070,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.669658+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.245573+00:00"
   },
   {
    "domain": "wealstore.com",
@@ -3078,7 +3078,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.663609+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.636265+00:00"
   },
   {
    "domain": "webshopit.com",
@@ -3086,7 +3086,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:21.878976+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.182955+00:00"
   },
   {
    "domain": "wivshop.com",
@@ -3094,7 +3094,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.352919+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.207698+00:00"
   },
   {
    "domain": "wjsgold.com",
@@ -3102,7 +3102,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.876697+00:00"
+   "checked_at_utc": "2026-12-21T23:59:09.543307+00:00"
   },
   {
    "domain": "xplorashop.com",
@@ -3110,7 +3110,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.472260+00:00"
+   "checked_at_utc": "2026-12-21T23:59:28.933024+00:00"
   },
   {
    "domain": "xshopp.com",
@@ -3118,7 +3118,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:12.435181+00:00"
+   "checked_at_utc": "2026-12-21T23:59:06.584016+00:00"
   },
   {
    "domain": "yajstore.com",
@@ -3126,7 +3126,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.424663+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.375028+00:00"
   },
   {
    "domain": "yasirstore.com",
@@ -3134,7 +3134,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:34.146158+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.087144+00:00"
   },
   {
    "domain": "yesshoppe.com",
@@ -3142,7 +3142,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:22.925672+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.388414+00:00"
   },
   {
    "domain": "yummyatlas.com",
@@ -3150,7 +3150,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:31.242785+00:00"
+   "checked_at_utc": "2026-12-21T23:59:27.082767+00:00"
   },
   {
    "domain": "zelanstore.com",
@@ -3158,7 +3158,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:28.926723+00:00"
+   "checked_at_utc": "2026-12-21T23:59:26.601053+00:00"
   },
   {
    "domain": "zeliishop.com",
@@ -3166,7 +3166,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:25.865652+00:00"
+   "checked_at_utc": "2026-12-21T23:59:20.517270+00:00"
   },
   {
    "domain": "zetrostore.com",
@@ -3174,7 +3174,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:29.684197+00:00"
+   "checked_at_utc": "2026-12-21T23:59:29.254293+00:00"
   },
   {
    "domain": "zhgjgold.com",
@@ -3182,7 +3182,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:16.175712+00:00"
+   "checked_at_utc": "2026-12-21T23:59:11.420068+00:00"
   },
   {
    "domain": "zonnishop.com",
@@ -3190,7 +3190,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:23.905816+00:00"
+   "checked_at_utc": "2026-12-21T23:59:18.981704+00:00"
   },
   {
    "domain": "zuxshop.com",
@@ -3198,7 +3198,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:14.380798+00:00"
+   "checked_at_utc": "2026-12-21T23:59:08.052373+00:00"
   },
   {
    "domain": "zynzshop.com",
@@ -3206,7 +3206,7 @@
    "drop_local": "2026-12-20 07:06 EST",
    "status": "available",
    "method": "rdap",
-   "checked_at_utc": "2026-12-21T14:02:17.388299+00:00"
+   "checked_at_utc": "2026-12-21T23:59:13.195665+00:00"
   }
  ]
 }
