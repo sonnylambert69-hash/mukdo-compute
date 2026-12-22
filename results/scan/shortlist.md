@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-21T23:59:55.354757+00:00
+# Dropped-domain scan — 2026-12-22T06:08:27.336431+00:00
 
-Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest shard 30.6s. Backend: tfidf.
+Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 29.2s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- yajstore.com — 85/100
-- vnaeshop.com — 85/100
-- vagashop.com — 85/100
-- storekum.com — 85/100
-- shopsuna.com — 85/100
-- shopnuko.com — 85/100
-- shopfeli.com — 85/100
-- shopegem.com — 85/100
-- rckvideo.com — 85/100
-- razoshop.com — 85/100
-- qazstore.com — 85/100
-- ototshop.com — 85/100
-- osclear.com — 85/100
-- ojenshop.com — 85/100
-- oathgold.com — 85/100
-- molushop.com — 85/100
-- kyovideo.com — 85/100
-- kishopon.com — 85/100
-- ivjstore.com — 85/100
-- iglstore.com — 85/100
+- videotb.com — 85/100
+- videoagt.com — 85/100
+- unixgold.com — 85/100
+- storesya.com — 85/100
+- shopusep.com — 85/100
+- shopnois.com — 85/100
+- shopifup.com — 85/100
+- shopayce.com — 85/100
+- obdushop.com — 85/100
+- naelshop.com — 85/100
+- istoresm.com — 85/100
+- helushop.com — 85/100
+- goldusde.com — 85/100
+- goldizio.com — 85/100
+- dishopi.com — 85/100
+- clearore.com — 85/100
+- ayawshop.com — 85/100
+- atregold.com — 85/100
+- amagshop.com — 85/100
+- aenshop.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businessfai.com — 0.6437
-- plpbusiness.com — 0.5538
-- fpsbusiness.com — 0.5474
-- goldyea.com — 0.356
-- goldaed.com — 0.3535
-- goldsbond.com — 0.3047
-- goldfermg.com — 0.2918
-- goldtoptan.com — 0.2859
-- goldleafmm.com — 0.2851
-- goldilinks.com — 0.2851
-- goldenducat.com — 0.2783
-- goldandoats.com — 0.2753
-- goldmindlab.com — 0.2676
-- tgoldshop.com — 0.2395
-- aisystore.com — 0.237
-- aigamstore.com — 0.2153
-- wjsgold.com — 0.2114
-- usdgolds.com — 0.1983
-- oathgold.com — 0.1973
-- aivideotx.com — 0.196
+- losbusiness.com — 0.5788
+- dksbusiness.com — 0.5683
+- goldusde.com — 0.2902
+- goldcoils.com — 0.2832
+- goldsekt.com — 0.2713
+- goldexits.com — 0.2693
+- goldizio.com — 0.2677
+- goldfleke.com — 0.2622
+- goldskart.com — 0.2615
+- goldenfiore.com — 0.2585
+- goldndirt.com — 0.255
+- goldyssey.com — 0.2535
+- goldproapp.com — 0.25
+- goldailign.com — 0.2441
+- goldevening.com — 0.2398
+- goldcrownh.com — 0.2388
+- goldpailins.com — 0.2373
+- goldbetplay.com — 0.2324
+- goldebetapk.com — 0.2313
+- goldagentfi.com — 0.2246
