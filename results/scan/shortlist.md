@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-22T18:40:55.375731+00:00
+# Dropped-domain scan — 2026-12-23T04:33:43.114125+00:00
 
-Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest shard 30.4s. Backend: tfidf.
+Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest shard 27.5s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -29,21 +29,21 @@ Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest sh
 
 - losbusiness.com — 0.5786
 - dksbusiness.com — 0.5682
-- goldusde.com — 0.2867
-- goldcoils.com — 0.283
-- goldsekt.com — 0.2711
-- goldexits.com — 0.269
-- goldizio.com — 0.2675
-- goldfleke.com — 0.2619
-- goldskart.com — 0.2601
-- goldenfiore.com — 0.2583
-- goldndirt.com — 0.2548
-- goldyssey.com — 0.2533
-- goldproapp.com — 0.2498
-- goldailign.com — 0.2439
-- goldevening.com — 0.2396
-- goldcrownh.com — 0.2386
-- goldpailins.com — 0.237
-- goldbetplay.com — 0.2314
-- goldebetapk.com — 0.2311
-- goldagentfi.com — 0.2249
+- goldusde.com — 0.2883
+- goldcoils.com — 0.284
+- goldsekt.com — 0.2726
+- goldexits.com — 0.2706
+- goldizio.com — 0.269
+- goldfleke.com — 0.2634
+- goldskart.com — 0.2616
+- goldenfiore.com — 0.2597
+- goldndirt.com — 0.2562
+- goldyssey.com — 0.2547
+- goldproapp.com — 0.2512
+- goldailign.com — 0.2453
+- goldevening.com — 0.241
+- goldcrownh.com — 0.2398
+- goldpailins.com — 0.2384
+- goldbetplay.com — 0.2328
+- goldebetapk.com — 0.2324
+- goldagentfi.com — 0.2263
