@@ -1,174 +1,174 @@
 {
  "input": "/tmp/names.json",
- "names": 397,
+ "names": 396,
  "top_by_regex_score": [
   {
-   "domain": "videotb.com",
+   "domain": "yuinshop.com",
    "score": 85
   },
   {
-   "domain": "videoagt.com",
+   "domain": "videogan.com",
    "score": 85
   },
   {
-   "domain": "unixgold.com",
+   "domain": "videodm.com",
    "score": 85
   },
   {
-   "domain": "storesya.com",
+   "domain": "verbrain.com",
    "score": 85
   },
   {
-   "domain": "shopusep.com",
+   "domain": "ucheshop.com",
    "score": 85
   },
   {
-   "domain": "shopnois.com",
+   "domain": "storeiz.com",
    "score": 85
   },
   {
-   "domain": "shopifup.com",
+   "domain": "shopzija.com",
    "score": 85
   },
   {
-   "domain": "shopayce.com",
+   "domain": "shoptoru.com",
    "score": 85
   },
   {
-   "domain": "obdushop.com",
+   "domain": "shoptati.com",
    "score": 85
   },
   {
-   "domain": "naelshop.com",
+   "domain": "shopoio.com",
    "score": 85
   },
   {
-   "domain": "istoresm.com",
+   "domain": "shopeuvi.com",
    "score": 85
   },
   {
-   "domain": "helushop.com",
+   "domain": "seqvideo.com",
    "score": 85
   },
   {
-   "domain": "goldusde.com",
+   "domain": "sdivideo.com",
    "score": 85
   },
   {
-   "domain": "goldizio.com",
+   "domain": "opistore.com",
    "score": 85
   },
   {
-   "domain": "dishopi.com",
+   "domain": "miceshop.com",
    "score": 85
   },
   {
-   "domain": "clearore.com",
+   "domain": "meaushop.com",
    "score": 85
   },
   {
-   "domain": "ayawshop.com",
+   "domain": "lioshopy.com",
    "score": 85
   },
   {
-   "domain": "atregold.com",
+   "domain": "keanshop.com",
    "score": 85
   },
   {
-   "domain": "amagshop.com",
+   "domain": "inonshop.com",
    "score": 85
   },
   {
-   "domain": "aenshop.com",
+   "domain": "imsashop.com",
    "score": 85
   }
  ],
  "top_by_semantic": [
   {
-   "domain": "losbusiness.com",
-   "similarity": 0.5788
+   "domain": "pxbusiness.com",
+   "similarity": 0.577
   },
   {
-   "domain": "dksbusiness.com",
-   "similarity": 0.5683
+   "domain": "ibabusiness.com",
+   "similarity": 0.5396
   },
   {
-   "domain": "goldusde.com",
-   "similarity": 0.2902
+   "domain": "egsbusiness.com",
+   "similarity": 0.5396
   },
   {
-   "domain": "goldcoils.com",
-   "similarity": 0.2832
+   "domain": "goldooon.com",
+   "similarity": 0.2879
   },
   {
-   "domain": "goldsekt.com",
-   "similarity": 0.2713
+   "domain": "goldenwc.com",
+   "similarity": 0.2858
   },
   {
-   "domain": "goldexits.com",
-   "similarity": 0.2693
+   "domain": "goldynova.com",
+   "similarity": 0.2708
   },
   {
-   "domain": "goldizio.com",
-   "similarity": 0.2677
+   "domain": "goldminesc.com",
+   "similarity": 0.2663
   },
   {
-   "domain": "goldfleke.com",
-   "similarity": 0.2622
+   "domain": "goldstonecp.com",
+   "similarity": 0.2647
   },
   {
-   "domain": "goldskart.com",
-   "similarity": 0.2615
+   "domain": "goldenmilo.com",
+   "similarity": 0.2624
   },
   {
-   "domain": "goldenfiore.com",
-   "similarity": 0.2585
+   "domain": "goldyyello.com",
+   "similarity": 0.2551
   },
   {
-   "domain": "goldndirt.com",
-   "similarity": 0.255
+   "domain": "goldleafpr.com",
+   "similarity": 0.2516
   },
   {
-   "domain": "goldyssey.com",
-   "similarity": 0.2535
+   "domain": "goldabcbet.com",
+   "similarity": 0.2516
   },
   {
-   "domain": "goldproapp.com",
-   "similarity": 0.25
+   "domain": "goldchipent.com",
+   "similarity": 0.2453
   },
   {
-   "domain": "goldailign.com",
-   "similarity": 0.2441
+   "domain": "goldenkeyfs.com",
+   "similarity": 0.2424
   },
   {
-   "domain": "goldevening.com",
-   "similarity": 0.2398
+   "domain": "goldglasssg.com",
+   "similarity": 0.242
   },
   {
-   "domain": "goldcrownh.com",
-   "similarity": 0.2388
+   "domain": "goldnovabot.com",
+   "similarity": 0.2404
   },
   {
-   "domain": "goldpailins.com",
-   "similarity": 0.2373
+   "domain": "pineshoppe.com",
+   "similarity": 0.2054
   },
   {
-   "domain": "goldbetplay.com",
-   "similarity": 0.2324
+   "domain": "brasgold.com",
+   "similarity": 0.1822
   },
   {
-   "domain": "goldebetapk.com",
-   "similarity": 0.2313
+   "domain": "phygold.com",
+   "similarity": 0.1783
   },
   {
-   "domain": "goldagentfi.com",
-   "similarity": 0.2246
+   "domain": "jpygold.com",
+   "similarity": 0.1739
   }
  ],
  "timings_s": {
-  "regex_scoring": 0.001,
-  "semantic_filter": 0.006,
-  "total": 0.008
+  "regex_scoring": 0.004,
+  "semantic_filter": 0.014,
+  "total": 0.018
  },
  "backend": "tfidf"
 }
