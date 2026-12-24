@@ -1,174 +1,174 @@
 {
  "input": "/tmp/names.json",
- "names": 396,
+ "names": 392,
  "top_by_regex_score": [
   {
-   "domain": "yuinshop.com",
+   "domain": "videouc.com",
    "score": 85
   },
   {
-   "domain": "videogan.com",
+   "domain": "uavatlas.com",
    "score": 85
   },
   {
-   "domain": "videodm.com",
+   "domain": "spampile.com",
    "score": 85
   },
   {
-   "domain": "verbrain.com",
+   "domain": "siqoshop.com",
    "score": 85
   },
   {
-   "domain": "ucheshop.com",
+   "domain": "shopzube.com",
    "score": 85
   },
   {
-   "domain": "storeiz.com",
+   "domain": "shopliwi.com",
    "score": 85
   },
   {
-   "domain": "shopzija.com",
+   "domain": "shopjain.com",
    "score": 85
   },
   {
-   "domain": "shoptoru.com",
+   "domain": "shopjaie.com",
    "score": 85
   },
   {
-   "domain": "shoptati.com",
+   "domain": "shopaula.com",
    "score": 85
   },
   {
-   "domain": "shopoio.com",
+   "domain": "quyushop.com",
    "score": 85
   },
   {
-   "domain": "shopeuvi.com",
+   "domain": "polagold.com",
    "score": 85
   },
   {
-   "domain": "seqvideo.com",
+   "domain": "myebrain.com",
    "score": 85
   },
   {
-   "domain": "sdivideo.com",
+   "domain": "lostores.com",
    "score": 85
   },
   {
-   "domain": "opistore.com",
+   "domain": "koenshop.com",
    "score": 85
   },
   {
-   "domain": "miceshop.com",
+   "domain": "jsjvideo.com",
    "score": 85
   },
   {
-   "domain": "meaushop.com",
+   "domain": "goldivas.com",
    "score": 85
   },
   {
-   "domain": "lioshopy.com",
+   "domain": "eumstore.com",
    "score": 85
   },
   {
-   "domain": "keanshop.com",
+   "domain": "digiteax.com",
    "score": 85
   },
   {
-   "domain": "inonshop.com",
+   "domain": "cleariko.com",
    "score": 85
   },
   {
-   "domain": "imsashop.com",
+   "domain": "brainmex.com",
    "score": 85
   }
  ],
  "top_by_semantic": [
   {
-   "domain": "pxbusiness.com",
-   "similarity": 0.577
+   "domain": "businesskos.com",
+   "similarity": 0.6774
   },
   {
-   "domain": "ibabusiness.com",
-   "similarity": 0.5396
+   "domain": "dblbusiness.com",
+   "similarity": 0.5637
   },
   {
-   "domain": "egsbusiness.com",
-   "similarity": 0.5396
+   "domain": "goldgld.com",
+   "similarity": 0.3118
   },
   {
-   "domain": "goldooon.com",
-   "similarity": 0.2879
+   "domain": "goldnd.com",
+   "similarity": 0.3102
   },
   {
-   "domain": "goldenwc.com",
-   "similarity": 0.2858
+   "domain": "goldgbp.com",
+   "similarity": 0.2893
   },
   {
-   "domain": "goldynova.com",
-   "similarity": 0.2708
+   "domain": "goldmis.com",
+   "similarity": 0.2863
   },
   {
-   "domain": "goldminesc.com",
-   "similarity": 0.2663
+   "domain": "goldlid.com",
+   "similarity": 0.2784
   },
   {
-   "domain": "goldstonecp.com",
-   "similarity": 0.2647
+   "domain": "goldivas.com",
+   "similarity": 0.2765
   },
   {
-   "domain": "goldenmilo.com",
-   "similarity": 0.2624
+   "domain": "goldrag.com",
+   "similarity": 0.2732
   },
   {
-   "domain": "goldyyello.com",
-   "similarity": 0.2551
+   "domain": "goldgldd.com",
+   "similarity": 0.2703
   },
   {
-   "domain": "goldleafpr.com",
-   "similarity": 0.2516
+   "domain": "goldwhas.com",
+   "similarity": 0.267
   },
   {
-   "domain": "goldabcbet.com",
-   "similarity": 0.2516
+   "domain": "aivorashop.com",
+   "similarity": 0.2596
   },
   {
-   "domain": "goldchipent.com",
-   "similarity": 0.2453
+   "domain": "goldhulk.com",
+   "similarity": 0.2462
   },
   {
-   "domain": "goldenkeyfs.com",
-   "similarity": 0.2424
+   "domain": "goldismine.com",
+   "similarity": 0.2443
   },
   {
-   "domain": "goldglasssg.com",
-   "similarity": 0.242
+   "domain": "goldlogsa.com",
+   "similarity": 0.2366
   },
   {
-   "domain": "goldnovabot.com",
-   "similarity": 0.2404
+   "domain": "goldiknox.com",
+   "similarity": 0.2358
   },
   {
-   "domain": "pineshoppe.com",
-   "similarity": 0.2054
+   "domain": "goldichik.com",
+   "similarity": 0.2344
   },
   {
-   "domain": "brasgold.com",
-   "similarity": 0.1822
+   "domain": "goldenmaind.com",
+   "similarity": 0.2289
   },
   {
-   "domain": "phygold.com",
-   "similarity": 0.1783
+   "domain": "goldzombie.com",
+   "similarity": 0.2281
   },
   {
-   "domain": "jpygold.com",
-   "similarity": 0.1739
+   "domain": "goldbugsc.com",
+   "similarity": 0.2276
   }
  ],
  "timings_s": {
-  "regex_scoring": 0.004,
-  "semantic_filter": 0.014,
-  "total": 0.018
+  "regex_scoring": 0.002,
+  "semantic_filter": 0.006,
+  "total": 0.008
  },
  "backend": "tfidf"
 }
