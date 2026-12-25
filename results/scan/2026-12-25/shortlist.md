@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-25T04:21:45.970331+00:00
+# Dropped-domain scan — 2026-12-25T12:58:47.471237+00:00
 
-Checked 400 names across 4 shards: 388 available, 12 taken, 0 unknown. Slowest shard 29.7s. Backend: tfidf.
+Checked 400 names across 4 shards: 398 available, 2 taken, 0 unknown. Slowest shard 28.0s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- videouc.com — 85/100
-- uavatlas.com — 85/100
-- spampile.com — 85/100
-- siqoshop.com — 85/100
-- shopzube.com — 85/100
-- shopliwi.com — 85/100
-- shopjain.com — 85/100
-- shopjaie.com — 85/100
-- shopaula.com — 85/100
-- quyushop.com — 85/100
-- polagold.com — 85/100
-- myebrain.com — 85/100
-- lostores.com — 85/100
-- koenshop.com — 85/100
-- jsjvideo.com — 85/100
-- goldivas.com — 85/100
-- eumstore.com — 85/100
-- digiteax.com — 85/100
-- cleariko.com — 85/100
-- brainmex.com — 85/100
+- egoldi.com — 90/100
+- shopyion.com — 85/100
+- shopnoue.com — 85/100
+- shopixfa.com — 85/100
+- shopahan.com — 85/100
+- saibrain.com — 85/100
+- reakshop.com — 85/100
+- qiuishop.com — 85/100
+- nacashop.com — 85/100
+- likashop.com — 85/100
+- lenogold.com — 85/100
+- laivshop.com — 85/100
+- jeuxgold.com — 85/100
+- ibraintv.com — 85/100
+- goldpoet.com — 85/100
+- goldotel.com — 85/100
+- goldemax.com — 85/100
+- bejashop.com — 85/100
+- aynishop.com — 85/100
+- aykashop.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businesskos.com — 0.6771
-- dblbusiness.com — 0.5634
-- goldgld.com — 0.3113
-- goldnd.com — 0.3096
-- goldgbp.com — 0.2887
-- goldmis.com — 0.2856
-- goldlid.com — 0.2779
-- goldivas.com — 0.2759
-- goldrag.com — 0.2727
-- goldgldd.com — 0.2698
-- goldwhas.com — 0.2664
-- aivorashop.com — 0.2595
-- goldhulk.com — 0.2458
-- goldismine.com — 0.2439
-- goldlogsa.com — 0.2359
-- goldiknox.com — 0.2354
-- goldichik.com — 0.234
-- goldenmaind.com — 0.2285
-- goldzombie.com — 0.2277
-- goldbugsc.com — 0.2271
+- japbusiness.com — 0.595
+- aihotshop.com — 0.2662
+- goldvd.com — 0.2557
+- goldwx.com — 0.2501
+- goldyc.com — 0.248
+- goldkm.com — 0.248
+- goldecs.com — 0.2407
+- goldpores.com — 0.2301
+- goldnov.com — 0.2276
+- goldclic.com — 0.2268
+- goldimme.com — 0.2188
+- goldmaks.com — 0.2185
+- goldemax.com — 0.2172
+- goldpoet.com — 0.2121
+- goldomaya.com — 0.2107
+- goldfuck.com — 0.2094
+- goldkatz.com — 0.2074
+- goldotel.com — 0.2073
+- goldypass.com — 0.2072
+- golddepo.com — 0.2054
