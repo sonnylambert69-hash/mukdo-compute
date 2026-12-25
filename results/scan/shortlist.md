@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-24T22:27:16.997330+00:00
+# Dropped-domain scan — 2026-12-25T04:21:45.970331+00:00
 
-Checked 400 names across 4 shards: 389 available, 11 taken, 0 unknown. Slowest shard 29.9s. Backend: tfidf.
+Checked 400 names across 4 shards: 388 available, 12 taken, 0 unknown. Slowest shard 29.7s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -27,23 +27,23 @@ Checked 400 names across 4 shards: 389 available, 11 taken, 0 unknown. Slowest s
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businesskos.com — 0.6773
-- dblbusiness.com — 0.5636
-- goldgld.com — 0.3114
-- goldnd.com — 0.3098
-- goldgbp.com — 0.2888
-- goldmis.com — 0.2859
-- goldlid.com — 0.278
-- goldivas.com — 0.2762
-- goldrag.com — 0.2728
-- goldgldd.com — 0.27
-- goldwhas.com — 0.2666
+- businesskos.com — 0.6771
+- dblbusiness.com — 0.5634
+- goldgld.com — 0.3113
+- goldnd.com — 0.3096
+- goldgbp.com — 0.2887
+- goldmis.com — 0.2856
+- goldlid.com — 0.2779
+- goldivas.com — 0.2759
+- goldrag.com — 0.2727
+- goldgldd.com — 0.2698
+- goldwhas.com — 0.2664
 - aivorashop.com — 0.2595
-- goldhulk.com — 0.2459
-- goldismine.com — 0.244
-- goldlogsa.com — 0.236
-- goldiknox.com — 0.2355
-- goldichik.com — 0.2341
-- goldenmaind.com — 0.2286
-- goldzombie.com — 0.2278
-- goldbugsc.com — 0.2272
+- goldhulk.com — 0.2458
+- goldismine.com — 0.2439
+- goldlogsa.com — 0.2359
+- goldiknox.com — 0.2354
+- goldichik.com — 0.234
+- goldenmaind.com — 0.2285
+- goldzombie.com — 0.2277
+- goldbugsc.com — 0.2271
