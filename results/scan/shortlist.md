@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-26T12:20:18.733936+00:00
+# Dropped-domain scan — 2026-12-26T21:19:57.312589+00:00
 
-Checked 400 names across 4 shards: 393 available, 7 taken, 0 unknown. Slowest shard 29.3s. Backend: tfidf.
+Checked 400 names across 4 shards: 393 available, 7 taken, 0 unknown. Slowest shard 27.2s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -27,23 +27,23 @@ Checked 400 names across 4 shards: 393 available, 7 taken, 0 unknown. Slowest sh
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- lgnbusiness.com — 0.566
-- hjkbusiness.com — 0.566
-- goldigold.com — 0.4118
-- goldretold.com — 0.2893
-- goldshy.com — 0.2872
-- golddis.com — 0.2799
-- goldseva.com — 0.2553
-- goldisim.com — 0.2496
-- goldapply.com — 0.2423
-- goldsingh.com — 0.2393
-- goldfortx.com — 0.2222
-- aietsyshops.com — 0.2215
-- goldinexpo.com — 0.2205
-- goldetcafe.com — 0.2203
-- goldestripe.com — 0.2193
-- goldcentres.com — 0.2173
-- goldengafk.com — 0.2168
-- goldwayusa.com — 0.2145
-- goldofgame.com — 0.2136
-- jomaineshop.com — 0.2135
+- lgnbusiness.com — 0.5707
+- hjkbusiness.com — 0.5707
+- goldigold.com — 0.4101
+- goldretold.com — 0.2878
+- goldshy.com — 0.2858
+- golddis.com — 0.2784
+- goldseva.com — 0.254
+- goldisim.com — 0.2483
+- goldapply.com — 0.241
+- goldsingh.com — 0.2381
+- aietsyshops.com — 0.2212
+- goldfortx.com — 0.221
+- goldinexpo.com — 0.2193
+- goldetcafe.com — 0.2192
+- goldestripe.com — 0.2179
+- jomaineshop.com — 0.2167
+- goldcentres.com — 0.2162
+- goldengafk.com — 0.2157
+- goldwayusa.com — 0.2134
+- goldofgame.com — 0.2125
