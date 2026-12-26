@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-25T22:26:43.558588+00:00
+# Dropped-domain scan — 2026-12-26T04:20:08.748926+00:00
 
-Checked 400 names across 4 shards: 398 available, 2 taken, 0 unknown. Slowest shard 29.9s. Backend: tfidf.
+Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 29.2s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -29,21 +29,21 @@ Checked 400 names across 4 shards: 398 available, 2 taken, 0 unknown. Slowest sh
 
 - japbusiness.com — 0.595
 - aihotshop.com — 0.2662
-- goldvd.com — 0.2557
-- goldwx.com — 0.2501
-- goldyc.com — 0.248
-- goldkm.com — 0.248
-- goldecs.com — 0.2407
-- goldpores.com — 0.2301
-- goldnov.com — 0.2276
-- goldclic.com — 0.2268
-- goldimme.com — 0.2188
-- goldmaks.com — 0.2185
-- goldemax.com — 0.2172
-- goldpoet.com — 0.2121
-- goldomaya.com — 0.2107
-- goldfuck.com — 0.2094
-- goldkatz.com — 0.2074
-- goldotel.com — 0.2073
-- goldypass.com — 0.2072
-- golddepo.com — 0.2054
+- goldvd.com — 0.2564
+- goldwx.com — 0.251
+- goldyc.com — 0.2489
+- goldkm.com — 0.2489
+- goldecs.com — 0.2415
+- goldpores.com — 0.2309
+- goldnov.com — 0.2284
+- goldclic.com — 0.2275
+- goldimme.com — 0.2196
+- goldmaks.com — 0.2193
+- goldemax.com — 0.218
+- goldpoet.com — 0.2129
+- goldomaya.com — 0.2115
+- goldfuck.com — 0.2101
+- goldkatz.com — 0.2081
+- goldotel.com — 0.208
+- goldypass.com — 0.2079
+- golddepo.com — 0.2061
