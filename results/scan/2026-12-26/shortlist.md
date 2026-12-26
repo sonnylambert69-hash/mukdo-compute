@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-26T04:20:08.748926+00:00
+# Dropped-domain scan — 2026-12-26T12:20:18.733936+00:00
 
-Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 29.2s. Backend: tfidf.
+Checked 400 names across 4 shards: 393 available, 7 taken, 0 unknown. Slowest shard 29.3s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- egoldi.com — 90/100
-- shopyion.com — 85/100
-- shopnoue.com — 85/100
-- shopixfa.com — 85/100
-- shopahan.com — 85/100
-- saibrain.com — 85/100
-- reakshop.com — 85/100
-- qiuishop.com — 85/100
-- nacashop.com — 85/100
-- likashop.com — 85/100
-- lenogold.com — 85/100
-- laivshop.com — 85/100
-- jeuxgold.com — 85/100
-- ibraintv.com — 85/100
-- goldpoet.com — 85/100
-- goldotel.com — 85/100
-- goldemax.com — 85/100
-- bejashop.com — 85/100
-- aynishop.com — 85/100
-- aykashop.com — 85/100
+- yojstore.com — 85/100
+- urbishop.com — 85/100
+- tufstore.com — 85/100
+- teseshop.com — 85/100
+- shopwail.com — 85/100
+- shopreka.com — 85/100
+- shopalif.com — 85/100
+- shopaela.com — 85/100
+- reizshop.com — 85/100
+- paweshop.com — 85/100
+- obkstore.com — 85/100
+- oapstore.com — 85/100
+- meoushop.com — 85/100
+- logitev.com — 85/100
+- laudshop.com — 85/100
+- itsagold.com — 85/100
+- goldseva.com — 85/100
+- goldisim.com — 85/100
+- gleashop.com — 85/100
+- gdistore.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- japbusiness.com — 0.595
-- aihotshop.com — 0.2662
-- goldvd.com — 0.2564
-- goldwx.com — 0.251
-- goldyc.com — 0.2489
-- goldkm.com — 0.2489
-- goldecs.com — 0.2415
-- goldpores.com — 0.2309
-- goldnov.com — 0.2284
-- goldclic.com — 0.2275
-- goldimme.com — 0.2196
-- goldmaks.com — 0.2193
-- goldemax.com — 0.218
-- goldpoet.com — 0.2129
-- goldomaya.com — 0.2115
-- goldfuck.com — 0.2101
-- goldkatz.com — 0.2081
-- goldotel.com — 0.208
-- goldypass.com — 0.2079
-- golddepo.com — 0.2061
+- lgnbusiness.com — 0.566
+- hjkbusiness.com — 0.566
+- goldigold.com — 0.4118
+- goldretold.com — 0.2893
+- goldshy.com — 0.2872
+- golddis.com — 0.2799
+- goldseva.com — 0.2553
+- goldisim.com — 0.2496
+- goldapply.com — 0.2423
+- goldsingh.com — 0.2393
+- goldfortx.com — 0.2222
+- aietsyshops.com — 0.2215
+- goldinexpo.com — 0.2205
+- goldetcafe.com — 0.2203
+- goldestripe.com — 0.2193
+- goldcentres.com — 0.2173
+- goldengafk.com — 0.2168
+- goldwayusa.com — 0.2145
+- goldofgame.com — 0.2136
+- jomaineshop.com — 0.2135
