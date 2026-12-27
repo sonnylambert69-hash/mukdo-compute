@@ -1,11 +1,17 @@
 {
- "checked_at_utc": "2026-12-20T11:46:18.113892+00:00",
+ "checked_at_utc": "2026-12-27T12:48:11.106252+00:00",
  "total": 68,
  "available": 41,
  "registered": 27,
  "unknown": 0,
- "changes_vs_previous": [],
- "expiring_within_30d": [],
+ "changes_vs_previous": [
+  "mkdo.com: HTTP 403 -> 200",
+  "muodo.com: HTTP 200 -> 000",
+  "mukco.com: HTTP 200 -> 000"
+ ],
+ "expiring_within_30d": [
+  "mukto.com expires in 27d (2027-01-23)"
+ ],
  "results": [
   {
    "domain": "amukdo.com",
@@ -20,7 +26,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:06.774960+00:00"
+   "checked_at_utc": "2026-12-27T12:46:55.701603+00:00"
   },
   {
    "domain": "getmukdo.com",
@@ -35,7 +41,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:35.216022+00:00"
+   "checked_at_utc": "2026-12-27T12:47:26.478499+00:00"
   },
   {
    "domain": "jukdo.com",
@@ -50,7 +56,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:30.174965+00:00"
+   "checked_at_utc": "2026-12-27T12:47:26.218732+00:00"
   },
   {
    "domain": "kukdo.com",
@@ -65,7 +71,7 @@
     "title": "\uad6d\ub3c4\ud654\ud559",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:32.344444+00:00"
+   "checked_at_utc": "2026-12-27T12:47:29.174557+00:00"
   },
   {
    "domain": "mhkdo.com",
@@ -80,22 +86,22 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:44.536136+00:00"
+   "checked_at_utc": "2026-12-27T12:47:31.100250+00:00"
   },
   {
    "domain": "mikdo.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "Atak Domain Bilgi Teknolojileri A.S.",
-   "created": "2024-12-02",
-   "expires": "2027-12-02",
+   "registrar": "",
+   "created": "",
+   "expires": "",
    "http": {
     "http_code": "200",
     "final_url": "https://mikdo.com/",
     "title": "mikdo \u2014 Yapay zek\u00e2 destekli \u00f6n muhasebe",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:43.862878+00:00"
+   "checked_at_utc": "2026-12-27T12:47:30.699427+00:00"
   },
   {
    "domain": "mkdo.com",
@@ -105,12 +111,12 @@
    "created": "2017-10-14",
    "expires": "2027-10-14",
    "http": {
-    "http_code": "403",
-    "final_url": "https://www.atom.com/name/MKDO",
-    "title": "Just a moment...",
-    "parked": false
+    "http_code": "200",
+    "final_url": "https://mkdo.com/",
+    "title": "MKDO.com \u2014 Premium Domain For Sale | Atom",
+    "parked": true
    },
-   "checked_at_utc": "2026-12-20T11:45:12.344988+00:00"
+   "checked_at_utc": "2026-12-27T12:47:08.630786+00:00"
   },
   {
    "domain": "mkudo.com",
@@ -125,7 +131,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:57.621949+00:00"
+   "checked_at_utc": "2026-12-27T12:47:52.025024+00:00"
   },
   {
    "domain": "mmukdo.com",
@@ -140,7 +146,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:26.428614+00:00"
+   "checked_at_utc": "2026-12-27T12:47:21.664290+00:00"
   },
   {
    "domain": "mokdo.com",
@@ -155,7 +161,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:08.101884+00:00"
+   "checked_at_utc": "2026-12-27T12:47:04.230157+00:00"
   },
   {
    "domain": "mu-kdo.com",
@@ -170,7 +176,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:36.516428+00:00"
+   "checked_at_utc": "2026-12-27T12:47:27.697780+00:00"
   },
   {
    "domain": "mucdo.com",
@@ -185,7 +191,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:11.985978+00:00"
+   "checked_at_utc": "2026-12-27T12:47:18.676645+00:00"
   },
   {
    "domain": "muckdo.com",
@@ -200,22 +206,22 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:29.471499+00:00"
+   "checked_at_utc": "2026-12-27T12:47:21.413508+00:00"
   },
   {
    "domain": "mudko.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "",
-   "created": "",
-   "expires": "",
+   "registrar": "Cloudflare, Inc.",
+   "created": "2014-12-17",
+   "expires": "2027-12-17",
    "http": {
     "http_code": "200",
     "final_url": "https://mudko.com/",
     "title": "Agent Ready Kit \u2014 get recommended by AI agents",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:58.912758+00:00"
+   "checked_at_utc": "2026-12-27T12:47:53.291101+00:00"
   },
   {
    "domain": "mudo.com",
@@ -230,22 +236,22 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:23.121052+00:00"
+   "checked_at_utc": "2026-12-27T12:47:19.237593+00:00"
   },
   {
    "domain": "mujdo.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "NameCheap, Inc.",
-   "created": "2023-04-25",
-   "expires": "2027-04-25",
+   "registrar": "",
+   "created": "",
+   "expires": "",
    "http": {
     "http_code": "000",
     "final_url": "https://mujdo.com/",
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:45.199438+00:00"
+   "checked_at_utc": "2026-12-27T12:47:31.495084+00:00"
   },
   {
    "domain": "muk-do.com",
@@ -260,22 +266,22 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:36.065059+00:00"
+   "checked_at_utc": "2026-12-27T12:47:27.299387+00:00"
   },
   {
    "domain": "mukco.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "",
-   "created": "",
-   "expires": "",
+   "registrar": "GoDaddy.com, LLC",
+   "created": "2019-03-12",
+   "expires": "2027-03-12",
    "http": {
-    "http_code": "200",
+    "http_code": "000",
     "final_url": "https://mukco.com/",
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:53.595160+00:00"
+   "checked_at_utc": "2026-12-27T12:47:36.005534+00:00"
   },
   {
    "domain": "mukd.com",
@@ -290,7 +296,7 @@
     "title": "mukd.com for sale | Spaceship.com",
     "parked": true
    },
-   "checked_at_utc": "2026-12-20T11:45:25.674686+00:00"
+   "checked_at_utc": "2026-12-27T12:47:21.100294+00:00"
   },
   {
    "domain": "mukda.com",
@@ -305,7 +311,7 @@
     "title": "Just a moment...",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:09.340434+00:00"
+   "checked_at_utc": "2026-12-27T12:47:15.747070+00:00"
   },
   {
    "domain": "mukddo.com",
@@ -320,37 +326,37 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:28.286944+00:00"
+   "checked_at_utc": "2026-12-27T12:47:24.616277+00:00"
   },
   {
    "domain": "mukdi.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "",
-   "created": "",
-   "expires": "",
+   "registrar": "Cloudflare, Inc.",
+   "created": "2015-03-15",
+   "expires": "2027-03-15",
    "http": {
     "http_code": "200",
     "final_url": "https://mukdi.com/",
     "title": "Web hosting &amp; cloud platform \u2014 Mukdi",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:55.646944+00:00"
+   "checked_at_utc": "2026-12-27T12:47:38.717036+00:00"
   },
   {
    "domain": "mukdl.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "",
-   "created": "",
-   "expires": "",
+   "registrar": "Gname 356 Inc",
+   "created": "2026-09-08",
+   "expires": "2027-09-08",
    "http": {
     "http_code": "000",
     "final_url": "https://mukdl.com/",
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:56.804255+00:00"
+   "checked_at_utc": "2026-12-27T12:47:50.571466+00:00"
   },
   {
    "domain": "mukdo-ai.com",
@@ -365,7 +371,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:32.186357+00:00"
+   "checked_at_utc": "2026-12-27T12:47:23.528835+00:00"
   },
   {
    "domain": "mukdo.ai",
@@ -380,7 +386,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:38.297844+00:00"
+   "checked_at_utc": "2026-12-27T12:47:29.536339+00:00"
   },
   {
    "domain": "mukdo.app",
@@ -395,7 +401,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:39.183247+00:00"
+   "checked_at_utc": "2026-12-27T12:47:30.393513+00:00"
   },
   {
    "domain": "mukdo.co",
@@ -410,22 +416,22 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:38.729313+00:00"
+   "checked_at_utc": "2026-12-27T12:47:29.965768+00:00"
   },
   {
    "domain": "mukdo.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "Wix.com Ltd.",
-   "created": "2026-11-30",
-   "expires": "2027-11-30",
+   "registrar": "",
+   "created": "",
+   "expires": "",
    "http": {
     "http_code": "200",
     "final_url": "https://mukdo.com/",
-    "title": "M.U.K.D.O Browser \u2014 AI Search, Voice, Debate &amp; Marketplace",
-    "parked": true
+    "title": "M.U.K.D.O Browser \u2014 AI Search, Voice, Debate &amp; Games",
+    "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:30.930993+00:00"
+   "checked_at_utc": "2026-12-27T12:47:22.675526+00:00"
   },
   {
    "domain": "mukdo.dev",
@@ -440,7 +446,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:39.617495+00:00"
+   "checked_at_utc": "2026-12-27T12:47:30.848125+00:00"
   },
   {
    "domain": "mukdo.io",
@@ -455,7 +461,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:37.854720+00:00"
+   "checked_at_utc": "2026-12-27T12:47:29.085838+00:00"
   },
   {
    "domain": "mukdo.net",
@@ -470,7 +476,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:36.948252+00:00"
+   "checked_at_utc": "2026-12-27T12:47:28.135443+00:00"
   },
   {
    "domain": "mukdo.online",
@@ -485,7 +491,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:40.839049+00:00"
+   "checked_at_utc": "2026-12-27T12:47:32.434147+00:00"
   },
   {
    "domain": "mukdo.org",
@@ -500,7 +506,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:37.417248+00:00"
+   "checked_at_utc": "2026-12-27T12:47:28.593630+00:00"
   },
   {
    "domain": "mukdo.shop",
@@ -515,7 +521,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:40.442336+00:00"
+   "checked_at_utc": "2026-12-27T12:47:31.844947+00:00"
   },
   {
    "domain": "mukdo.xyz",
@@ -530,7 +536,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:40.050099+00:00"
+   "checked_at_utc": "2026-12-27T12:47:31.405160+00:00"
   },
   {
    "domain": "mukdoa.com",
@@ -545,7 +551,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:46:01.047051+00:00"
+   "checked_at_utc": "2026-12-27T12:47:55.920422+00:00"
   },
   {
    "domain": "mukdoai.com",
@@ -560,7 +566,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:31.489930+00:00"
+   "checked_at_utc": "2026-12-27T12:47:23.069213+00:00"
   },
   {
    "domain": "mukdoapp.com",
@@ -575,7 +581,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:33.035264+00:00"
+   "checked_at_utc": "2026-12-27T12:47:24.417538+00:00"
   },
   {
    "domain": "mukdobiz.com",
@@ -590,7 +596,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:35.642653+00:00"
+   "checked_at_utc": "2026-12-27T12:47:26.893166+00:00"
   },
   {
    "domain": "mukdobusiness.com",
@@ -605,7 +611,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:34.315148+00:00"
+   "checked_at_utc": "2026-12-27T12:47:25.628063+00:00"
   },
   {
    "domain": "mukdoes.com",
@@ -620,7 +626,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:46:01.766718+00:00"
+   "checked_at_utc": "2026-12-27T12:47:56.311869+00:00"
   },
   {
    "domain": "mukdoh.com",
@@ -635,7 +641,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:28.829394+00:00"
+   "checked_at_utc": "2026-12-27T12:47:20.812293+00:00"
   },
   {
    "domain": "mukdoo.com",
@@ -650,7 +656,7 @@
     "title": "ConnectYourDomain Error | Wix.com",
     "parked": true
    },
-   "checked_at_utc": "2026-12-20T11:45:28.957197+00:00"
+   "checked_at_utc": "2026-12-27T12:47:25.217300+00:00"
   },
   {
    "domain": "mukdoonline.com",
@@ -665,7 +671,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:33.446704+00:00"
+   "checked_at_utc": "2026-12-27T12:47:24.848827+00:00"
   },
   {
    "domain": "mukdos.com",
@@ -680,7 +686,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:44:51.365728+00:00"
+   "checked_at_utc": "2026-12-27T12:46:53.975483+00:00"
   },
   {
    "domain": "mukdotech.com",
@@ -695,7 +701,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:33.879990+00:00"
+   "checked_at_utc": "2026-12-27T12:47:25.243030+00:00"
   },
   {
    "domain": "mukdow.com",
@@ -710,7 +716,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:30.093850+00:00"
+   "checked_at_utc": "2026-12-27T12:47:21.963172+00:00"
   },
   {
    "domain": "mukdox.com",
@@ -725,7 +731,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:46:02.528938+00:00"
+   "checked_at_utc": "2026-12-27T12:47:56.705696+00:00"
   },
   {
    "domain": "mukdp.com",
@@ -740,7 +746,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:56.049221+00:00"
+   "checked_at_utc": "2026-12-27T12:47:39.295201+00:00"
   },
   {
    "domain": "mukdu.com",
@@ -755,7 +761,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:10.589469+00:00"
+   "checked_at_utc": "2026-12-27T12:47:16.935253+00:00"
   },
   {
    "domain": "mukduo.com",
@@ -770,7 +776,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:07.349834+00:00"
+   "checked_at_utc": "2026-12-27T12:46:58.561228+00:00"
   },
   {
    "domain": "mukfo.com",
@@ -785,7 +791,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:52.681539+00:00"
+   "checked_at_utc": "2026-12-27T12:47:34.630271+00:00"
   },
   {
    "domain": "mukkdo.com",
@@ -800,7 +806,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:27.876167+00:00"
+   "checked_at_utc": "2026-12-27T12:47:23.882414+00:00"
   },
   {
    "domain": "muko.com",
@@ -815,7 +821,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:24.827214+00:00"
+   "checked_at_utc": "2026-12-27T12:47:20.080141+00:00"
   },
   {
    "domain": "mukod.com",
@@ -830,22 +836,22 @@
     "title": "Mukod \u2014 AI Skin Intelligence for Skin You Can Measure",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:46:00.294566+00:00"
+   "checked_at_utc": "2026-12-27T12:47:55.421235+00:00"
   },
   {
    "domain": "mukro.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "",
-   "created": "",
-   "expires": "",
+   "registrar": "DropCatch.com 1458 LLC",
+   "created": "2026-05-04",
+   "expires": "2027-05-04",
    "http": {
     "http_code": "403",
     "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=mukro.com",
     "title": "Just a moment...",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:54.484701+00:00"
+   "checked_at_utc": "2026-12-27T12:47:37.165246+00:00"
   },
   {
    "domain": "mukso.com",
@@ -860,22 +866,22 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:52.273808+00:00"
+   "checked_at_utc": "2026-12-27T12:47:34.255538+00:00"
   },
   {
    "domain": "mukto.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "",
-   "created": "",
-   "expires": "",
+   "registrar": "Bluehost Inc.",
+   "created": "2005-01-23",
+   "expires": "2027-01-23",
    "http": {
     "http_code": "200",
     "final_url": "https://mukto.com/",
     "title": "Greendragonarts.net",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:28.216047+00:00"
+   "checked_at_utc": "2026-12-27T12:47:20.044940+00:00"
   },
   {
    "domain": "mukxo.com",
@@ -890,37 +896,37 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:53.099922+00:00"
+   "checked_at_utc": "2026-12-27T12:47:35.010605+00:00"
   },
   {
    "domain": "muldo.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "1API GmbH",
-   "created": "2006-03-02",
-   "expires": "2027-03-02",
+   "registrar": "",
+   "created": "",
+   "expires": "",
    "http": {
     "http_code": "200",
     "final_url": "https://muldo.com/",
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:47.484614+00:00"
+   "checked_at_utc": "2026-12-27T12:47:32.978142+00:00"
   },
   {
    "domain": "muodo.com",
    "doh_status": 0,
    "status": "registered",
-   "registrar": "GoDaddy.com, LLC",
-   "created": "2012-10-27",
-   "expires": "2027-10-27",
+   "registrar": "",
+   "created": "",
+   "expires": "",
    "http": {
-    "http_code": "200",
+    "http_code": "000",
     "final_url": "https://muodo.com/",
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:48.351543+00:00"
+   "checked_at_utc": "2026-12-27T12:47:33.402077+00:00"
   },
   {
    "domain": "muukdo.com",
@@ -935,7 +941,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:27.185895+00:00"
+   "checked_at_utc": "2026-12-27T12:47:22.916666+00:00"
   },
   {
    "domain": "mykdo.com",
@@ -950,7 +956,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:42.974059+00:00"
+   "checked_at_utc": "2026-12-27T12:47:30.017355+00:00"
   },
   {
    "domain": "mymukdo.com",
@@ -965,7 +971,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:32.597944+00:00"
+   "checked_at_utc": "2026-12-27T12:47:23.967386+00:00"
   },
   {
    "domain": "nukdo.com",
@@ -980,7 +986,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:29.696436+00:00"
+   "checked_at_utc": "2026-12-27T12:47:25.802458+00:00"
   },
   {
    "domain": "themukdo.com",
@@ -995,7 +1001,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:34.754707+00:00"
+   "checked_at_utc": "2026-12-27T12:47:26.033538+00:00"
   },
   {
    "domain": "ukdo.com",
@@ -1010,7 +1016,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:11.165565+00:00"
+   "checked_at_utc": "2026-12-27T12:47:07.338259+00:00"
   },
   {
    "domain": "umkdo.com",
@@ -1025,7 +1031,7 @@
     "title": "",
     "parked": false
    },
-   "checked_at_utc": "2026-12-20T11:45:57.204310+00:00"
+   "checked_at_utc": "2026-12-27T12:47:51.524942+00:00"
   }
  ]
 }
