@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-27T12:34:55.302153+00:00
+# Dropped-domain scan — 2026-12-27T21:50:59.117881+00:00
 
-Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest shard 29.7s. Backend: tfidf.
+Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest shard 27.1s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -29,21 +29,21 @@ Checked 400 names across 4 shards: 397 available, 3 taken, 0 unknown. Slowest sh
 
 - businessinv.com — 0.7091
 - amvbusiness.com — 0.5645
-- goldgolds.com — 0.3856
-- goldsstore.com — 0.2871
-- golduhold.com — 0.2855
-- goldenxhold.com — 0.2667
-- goldsfi.com — 0.2645
-- goldbyr.com — 0.2388
-- goldsfin.com — 0.2383
-- goldspro.com — 0.2372
-- goldptc.com — 0.2369
-- goldsbuy.com — 0.2327
-- goldnike.com — 0.2322
-- goldenode.com — 0.2317
-- goldenrai.com — 0.2307
-- goldlies.com — 0.2289
-- goldsctv.com — 0.2287
-- goldestake.com — 0.2194
-- goldnesty.com — 0.2189
-- goldinode.com — 0.2187
+- goldgolds.com — 0.3852
+- goldsstore.com — 0.2861
+- golduhold.com — 0.2851
+- goldenxhold.com — 0.2664
+- goldsfi.com — 0.2642
+- goldbyr.com — 0.2385
+- goldsfin.com — 0.238
+- goldspro.com — 0.2369
+- goldptc.com — 0.2366
+- goldsbuy.com — 0.2324
+- goldnike.com — 0.2318
+- goldenode.com — 0.2313
+- goldenrai.com — 0.2304
+- goldlies.com — 0.2286
+- goldsctv.com — 0.2284
+- goldestake.com — 0.2191
+- goldnesty.com — 0.2187
+- goldinode.com — 0.2183
