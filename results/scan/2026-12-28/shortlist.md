@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-28T04:26:45.906059+00:00
+# Dropped-domain scan — 2026-12-28T15:27:18.113027+00:00
 
-Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest shard 30.9s. Backend: tfidf.
+Checked 400 names across 4 shards: 400 available, 0 taken, 0 unknown. Slowest shard 28.3s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- igoldx.com — 90/100
-- zvgvideo.com — 85/100
-- zauqshop.com — 85/100
-- vireshop.com — 85/100
-- vaoshop.com — 85/100
-- ukoshop.com — 85/100
-- topshopi.com — 85/100
-- tevoshop.com — 85/100
-- storexup.com — 85/100
-- sogitea.com — 85/100
-- shopnaru.com — 85/100
-- shopmiza.com — 85/100
-- shopdobu.com — 85/100
-- raulshop.com — 85/100
-- qostores.com — 85/100
-- pamushop.com — 85/100
-- mamatlas.com — 85/100
-- kifegold.com — 85/100
-- juistore.com — 85/100
-- itaoshop.com — 85/100
+- aqgold.com — 90/100
+- zivishop.com — 85/100
+- testorev.com — 85/100
+- storenko.com — 85/100
+- sijishop.com — 85/100
+- shoproci.com — 85/100
+- shopgavi.com — 85/100
+- shopeazo.com — 85/100
+- rangitek.com — 85/100
+- ormstore.com — 85/100
+- olpstore.com — 85/100
+- numushop.com — 85/100
+- kafushop.com — 85/100
+- horushop.com — 85/100
+- havstore.com — 85/100
+- gupshopi.com — 85/100
+- fonashop.com — 85/100
+- begishop.com — 85/100
+- atlasmug.com — 85/100
+- amjstore.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businessinv.com — 0.7091
-- amvbusiness.com — 0.5645
-- goldgolds.com — 0.3852
-- goldsstore.com — 0.2861
-- golduhold.com — 0.2851
-- goldenxhold.com — 0.2664
-- goldsfi.com — 0.2642
-- goldbyr.com — 0.2385
-- goldsfin.com — 0.238
-- goldspro.com — 0.2369
-- goldptc.com — 0.2366
-- goldsbuy.com — 0.2324
-- goldnike.com — 0.2318
-- goldenode.com — 0.2313
-- goldenrai.com — 0.2304
-- goldlies.com — 0.2286
-- goldsctv.com — 0.2284
-- goldestake.com — 0.2191
-- goldnesty.com — 0.2187
-- goldinode.com — 0.2183
+- businesscdc.com — 0.6191
+- businessdmc.com — 0.6095
+- rajbusiness.com — 0.524
+- gxtbusiness.com — 0.5156
+- ebusinessbd.com — 0.5133
+- jsbusinesst.com — 0.5125
+- goldstok.com — 0.3267
+- goldenshy.com — 0.314
+- goldeilaj.com — 0.2907
+- goldenvera.com — 0.2897
+- goldenmomco.com — 0.2708
+- goldenmitch.com — 0.2708
+- goldenkohen.com — 0.2682
+- goldeneilaj.com — 0.2642
+- goldbergvc.com — 0.2625
+- goldtbilisi.com — 0.2529
+- goldtimetea.com — 0.2477
+- aivideosex.com — 0.2247
+- aqgold.com — 0.2049
+- husgold.com — 0.1956
