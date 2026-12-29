@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-28T15:27:18.113027+00:00
+# Dropped-domain scan — 2026-12-29T01:27:21.065301+00:00
 
-Checked 400 names across 4 shards: 400 available, 0 taken, 0 unknown. Slowest shard 28.3s. Backend: tfidf.
+Checked 400 names across 4 shards: 399 available, 1 taken, 0 unknown. Slowest shard 28.7s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -27,23 +27,23 @@ Checked 400 names across 4 shards: 400 available, 0 taken, 0 unknown. Slowest sh
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businesscdc.com — 0.6191
-- businessdmc.com — 0.6095
-- rajbusiness.com — 0.524
-- gxtbusiness.com — 0.5156
-- ebusinessbd.com — 0.5133
-- jsbusinesst.com — 0.5125
-- goldstok.com — 0.3267
-- goldenshy.com — 0.314
+- businesscdc.com — 0.6203
+- businessdmc.com — 0.6107
+- rajbusiness.com — 0.5255
+- gxtbusiness.com — 0.5171
+- ebusinessbd.com — 0.5148
+- jsbusinesst.com — 0.514
+- goldstok.com — 0.3266
+- goldenshy.com — 0.3139
 - goldeilaj.com — 0.2907
-- goldenvera.com — 0.2897
-- goldenmomco.com — 0.2708
-- goldenmitch.com — 0.2708
-- goldenkohen.com — 0.2682
-- goldeneilaj.com — 0.2642
-- goldbergvc.com — 0.2625
-- goldtbilisi.com — 0.2529
-- goldtimetea.com — 0.2477
+- goldenvera.com — 0.2896
+- goldenmomco.com — 0.2707
+- goldenmitch.com — 0.2707
+- goldenkohen.com — 0.2681
+- goldeneilaj.com — 0.2641
+- goldbergvc.com — 0.2624
+- goldtbilisi.com — 0.2528
+- goldtimetea.com — 0.2476
 - aivideosex.com — 0.2247
-- aqgold.com — 0.2049
-- husgold.com — 0.1956
+- aqgold.com — 0.2048
+- husgold.com — 0.1955
