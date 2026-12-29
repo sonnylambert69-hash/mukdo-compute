@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-29T01:27:21.065301+00:00
+# Dropped-domain scan — 2026-12-29T14:28:06.256375+00:00
 
-Checked 400 names across 4 shards: 399 available, 1 taken, 0 unknown. Slowest shard 28.7s. Backend: tfidf.
+Checked 400 names across 4 shards: 384 available, 16 taken, 0 unknown. Slowest shard 28.4s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- aqgold.com — 90/100
-- zivishop.com — 85/100
-- testorev.com — 85/100
-- storenko.com — 85/100
-- sijishop.com — 85/100
-- shoproci.com — 85/100
-- shopgavi.com — 85/100
-- shopeazo.com — 85/100
-- rangitek.com — 85/100
-- ormstore.com — 85/100
-- olpstore.com — 85/100
-- numushop.com — 85/100
-- kafushop.com — 85/100
-- horushop.com — 85/100
-- havstore.com — 85/100
-- gupshopi.com — 85/100
-- fonashop.com — 85/100
-- begishop.com — 85/100
-- atlasmug.com — 85/100
-- amjstore.com — 85/100
+- zogitech.com — 85/100
+- zapatlas.com — 85/100
+- yumatlas.com — 85/100
+- yeyishop.com — 85/100
+- wsmvideo.com — 85/100
+- urobrain.com — 85/100
+- soveshop.com — 85/100
+- shopsoi.com — 85/100
+- shopsifa.com — 85/100
+- shopmune.com — 85/100
+- shopelyo.com — 85/100
+- shopdoba.com — 85/100
+- reihshop.com — 85/100
+- nereshop.com — 85/100
+- neogoldz.com — 85/100
+- msxvideo.com — 85/100
+- lsvideos.com — 85/100
+- latishop.com — 85/100
+- ipstores.com — 85/100
+- iebrains.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businesscdc.com — 0.6203
-- businessdmc.com — 0.6107
-- rajbusiness.com — 0.5255
-- gxtbusiness.com — 0.5171
-- ebusinessbd.com — 0.5148
-- jsbusinesst.com — 0.514
-- goldstok.com — 0.3266
-- goldenshy.com — 0.3139
-- goldeilaj.com — 0.2907
-- goldenvera.com — 0.2896
-- goldenmomco.com — 0.2707
-- goldenmitch.com — 0.2707
-- goldenkohen.com — 0.2681
-- goldeneilaj.com — 0.2641
-- goldbergvc.com — 0.2624
-- goldtbilisi.com — 0.2528
-- goldtimetea.com — 0.2476
-- aivideosex.com — 0.2247
-- aqgold.com — 0.2048
-- husgold.com — 0.1955
+- businessnv.com — 0.7044
+- goldbetgold.com — 0.3993
+- goldgoldbcn.com — 0.3486
+- goldoso.com — 0.2926
+- goldiko.com — 0.2855
+- goldiex.com — 0.2855
+- goldenjz.com — 0.2705
+- goldpery.com — 0.2656
+- aidsshop.com — 0.2608
+- goldxusd.com — 0.2591
+- goldbetsk.com — 0.2538
+- goldenmid.com — 0.2536
+- goldenrmb.com — 0.2494
+- goldflood.com — 0.2472
+- goldwised.com — 0.2429
+- goldenshiba.com — 0.236
+- goldpiphub.com — 0.2292
+- aiuikashop.com — 0.2277
+- goldrockets.com — 0.2249
+- goldenrtour.com — 0.224
