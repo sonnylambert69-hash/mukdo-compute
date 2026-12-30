@@ -6,7 +6,7 @@ Runs on the free GitHub Actions runner (ping-monitor workflow).
 
 Checks, read-only HTTP GETs:
 - mukdo.com, www.mukdo.com, scammerkiller.com, spammerkiller.com,
-  videodishes.com, gite-namaste.com, clearpatchv2.com, gold-magnet.com
+  videodishes.com, gite-namaste.com, gold-magnet.com
 - https://mukdo-mining-proxy-production.up.railway.app/health
 
 Writes results/ping/latest.json. With --previous it reports which
@@ -33,7 +33,6 @@ SITES = [
     ("spammerkiller.com", "https://spammerkiller.com/"),
     ("videodishes.com", "https://videodishes.com/"),
     ("gite-namaste.com", "https://gite-namaste.com/"),
-    ("clearpatchv2.com", "https://clearpatchv2.com/"),
     ("gold-magnet.com", "https://gold-magnet.com/"),
     ("mining-proxy", "https://mukdo-mining-proxy-production.up.railway.app/health"),
 ]
