@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-30T13:35:08.666262+00:00
+# Dropped-domain scan — 2026-12-30T23:13:59.985397+00:00
 
-Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest shard 29.4s. Backend: tfidf.
+Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest shard 28.0s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -27,23 +27,23 @@ Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest sh
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businesseat.com — 0.6511
-- sonbusiness.com — 0.5516
-- agebusiness.com — 0.5406
-- tabbusiness.com — 0.5386
-- addubusiness.com — 0.502
-- golddou.com — 0.3304
-- goldkhan.com — 0.3117
-- goldchainer.com — 0.2967
-- goldchener.com — 0.2911
+- businesseat.com — 0.6606
+- sonbusiness.com — 0.5627
+- agebusiness.com — 0.5518
+- tabbusiness.com — 0.5498
+- golddou.com — 0.3303
+- goldkhan.com — 0.3116
+- goldchainer.com — 0.2962
+- goldchener.com — 0.291
 - goldenyuda.com — 0.2859
-- goldstreamy.com — 0.2788
-- goldstreamx.com — 0.2761
-- goldmansoft.com — 0.2727
+- goldstreamy.com — 0.2787
+- goldstreamx.com — 0.276
+- goldmansoft.com — 0.2729
 - aidenyshop.com — 0.2503
 - airbnbgold.com — 0.2018
-- upgoldgo.com — 0.1905
+- upgoldgo.com — 0.1904
 - mgoldllc.com — 0.1797
-- upgoldapp.com — 0.1773
-- cgoldensa.com — 0.1772
-- caglagold.com — 0.1757
+- upgoldapp.com — 0.1772
+- cgoldensa.com — 0.1771
+- caglagold.com — 0.1756
+- shopeeshops.com — 0.1748
