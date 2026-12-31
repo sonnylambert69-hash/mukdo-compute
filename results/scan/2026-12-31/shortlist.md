@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2026-12-31T04:48:37.900402+00:00
+# Dropped-domain scan — 2026-12-31T13:49:31.379952+00:00
 
-Checked 400 names across 4 shards: 394 available, 6 taken, 0 unknown. Slowest shard 30.1s. Backend: tfidf.
+Checked 400 names across 4 shards: 400 available, 0 taken, 0 unknown. Slowest shard 27.5s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- zapeshop.com — 85/100
-- xmestore.com — 85/100
-- xiroshop.com — 85/100
-- wfovideo.com — 85/100
-- wahashop.com — 85/100
-- videogh.com — 85/100
-- videock.com — 85/100
-- upgoldgo.com — 85/100
-- skagitek.com — 85/100
-- shoprere.com — 85/100
-- shopmaum.com — 85/100
-- shopexgo.com — 85/100
-- shopesha.com — 85/100
-- pebrains.com — 85/100
-- oazstore.com — 85/100
-- ihushop.com — 85/100
-- emanshop.com — 85/100
-- clearwig.com — 85/100
-- buxoshop.com — 85/100
-- ankeshop.com — 85/100
+- zenushop.com — 85/100
+- videovic.com — 85/100
+- unyushop.com — 85/100
+- shopsata.com — 85/100
+- shopriti.com — 85/100
+- shopothi.com — 85/100
+- shopfaba.com — 85/100
+- shopavag.com — 85/100
+- shopaone.com — 85/100
+- rihashop.com — 85/100
+- qakushop.com — 85/100
+- patchium.com — 85/100
+- odastore.com — 85/100
+- kayoshop.com — 85/100
+- jijoshop.com — 85/100
+- ishopeu.com — 85/100
+- inomshop.com — 85/100
+- heakshop.com — 85/100
+- hasoshop.com — 85/100
+- frevideo.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- businesseat.com — 0.6606
-- sonbusiness.com — 0.5627
-- agebusiness.com — 0.5518
-- tabbusiness.com — 0.5498
-- golddou.com — 0.3303
-- goldkhan.com — 0.3116
-- goldchainer.com — 0.2962
-- goldchener.com — 0.291
-- goldenyuda.com — 0.2859
-- goldstreamy.com — 0.2787
-- goldstreamx.com — 0.276
-- goldmansoft.com — 0.2729
-- aidenyshop.com — 0.2503
-- airbnbgold.com — 0.2018
-- upgoldgo.com — 0.1904
-- mgoldllc.com — 0.1797
-- upgoldapp.com — 0.1772
-- cgoldensa.com — 0.1771
-- caglagold.com — 0.1756
-- shopeeshops.com — 0.1748
+- businesslos.com — 0.6467
+- businessecke.com — 0.61
+- dakabusiness.com — 0.5268
+- fellbusiness.com — 0.5251
+- dokabusiness.com — 0.5251
+- goldegn.com — 0.3302
+- goldminea.com — 0.2961
+- goldenurge.com — 0.2857
+- goldencheap.com — 0.2849
+- goldconsole.com — 0.276
+- goldenealge.com — 0.2689
+- aifixshop.com — 0.2638
+- goldenaltai.com — 0.2614
+- goldenpruel.com — 0.2495
+- goldiumizer.com — 0.2436
+- goldloanhub.com — 0.2418
+- aimantikshop.com — 0.2084
+- yurgold.com — 0.1878
+- onshoplines.com — 0.1766
+- grusgold.com — 0.1727
