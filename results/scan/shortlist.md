@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2026-12-31T13:49:31.379952+00:00
+# Dropped-domain scan — 2026-12-31T23:05:11.084652+00:00
 
-Checked 400 names across 4 shards: 400 available, 0 taken, 0 unknown. Slowest shard 27.5s. Backend: tfidf.
+Checked 400 names across 4 shards: 400 available, 0 taken, 0 unknown. Slowest shard 24.8s. Backend: tfidf.
 
 ## Top 20 by regex score
 
