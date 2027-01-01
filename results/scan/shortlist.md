@@ -1,6 +1,6 @@
-# Dropped-domain scan — 2027-01-01T05:04:04.009059+00:00
+# Dropped-domain scan — 2027-01-01T14:25:40.532735+00:00
 
-Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest shard 28.6s. Backend: tfidf.
+Checked 400 names across 4 shards: 396 available, 4 taken, 0 unknown. Slowest shard 28.7s. Backend: tfidf.
 
 ## Top 20 by regex score
 
@@ -27,23 +27,23 @@ Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest sh
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- mosbusiness.com — 0.5469
-- hplbusiness.com — 0.543
-- mtbbusiness.com — 0.5392
-- lnkbusiness.com — 0.5392
-- goldkei.com — 0.2901
-- goldipr.com — 0.2895
-- goldexup.com — 0.2836
-- goldversa.com — 0.2614
-- goldetown.com — 0.2581
-- goldnbean.com — 0.2557
-- goldlasting.com — 0.2429
-- goldsaturn.com — 0.2377
-- goldaxisfx.com — 0.2348
-- goldspatial.com — 0.2332
-- goldarsport.com — 0.233
-- goldhaptic.com — 0.2316
-- airmilishop.com — 0.2313
+- mosbusiness.com — 0.559
+- mtbbusiness.com — 0.5514
+- lnkbusiness.com — 0.5514
+- goldkei.com — 0.2902
+- goldipr.com — 0.2896
+- goldexup.com — 0.2837
+- goldversa.com — 0.2615
+- goldnbean.com — 0.2559
+- goldetown.com — 0.2543
+- goldlasting.com — 0.244
+- goldsaturn.com — 0.2378
+- goldaxisfx.com — 0.2349
+- goldspatial.com — 0.2333
+- goldarsport.com — 0.2331
+- goldhaptic.com — 0.2317
+- airmilishop.com — 0.2315
+- leineshop.com — 0.2271
 - goldendiggs.com — 0.2265
-- goldsegment.com — 0.2258
+- goldsegment.com — 0.2259
 - airvexstore.com — 0.2247
