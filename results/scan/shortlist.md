@@ -1,49 +1,49 @@
-# Dropped-domain scan — 2027-01-02T04:38:13.856855+00:00
+# Dropped-domain scan — 2027-01-02T12:56:26.218386+00:00
 
-Checked 400 names across 4 shards: 396 available, 4 taken, 0 unknown. Slowest shard 29.5s. Backend: tfidf.
+Checked 400 names across 4 shards: 395 available, 5 taken, 0 unknown. Slowest shard 28.7s. Backend: tfidf.
 
 ## Top 20 by regex score
 
-- zomvideo.com — 85/100
-- treushop.com — 85/100
-- shopnale.com — 85/100
-- shopimvu.com — 85/100
-- shopiaf.com — 85/100
-- shopeyax.com — 85/100
-- shopaniq.com — 85/100
-- pafishop.com — 85/100
-- obestore.com — 85/100
-- menishop.com — 85/100
-- janoshop.com — 85/100
-- goldkei.com — 85/100
-- goldexup.com — 85/100
-- gitepeva.com — 85/100
-- fajstore.com — 85/100
-- egonshop.com — 85/100
-- egoldira.com — 85/100
-- zshoppie.com — 83/100
-- storekee.com — 83/100
-- shopezoo.com — 83/100
+- ziashop.com — 85/100
+- yusishop.com — 85/100
+- xairshop.com — 85/100
+- vpcvideo.com — 85/100
+- videovgy.com — 85/100
+- videocim.com — 85/100
+- shopzini.com — 85/100
+- shopnoha.com — 85/100
+- shopmomi.com — 85/100
+- shoplofi.com — 85/100
+- shopliyo.com — 85/100
+- shopfami.com — 85/100
+- shopakhi.com — 85/100
+- rogitel.com — 85/100
+- quleshop.com — 85/100
+- ospstore.com — 85/100
+- octushop.com — 85/100
+- obagold.com — 85/100
+- metzgite.com — 85/100
+- kualshop.com — 85/100
 
 ## Top 20 by semantic similarity (queries: mukdo, ai, business, shop, gold)
 
-- mosbusiness.com — 0.559
-- mtbbusiness.com — 0.5514
-- lnkbusiness.com — 0.5514
-- goldkei.com — 0.2902
-- goldipr.com — 0.2896
-- goldexup.com — 0.2837
-- goldversa.com — 0.2615
-- goldnbean.com — 0.2559
-- goldetown.com — 0.2543
-- goldlasting.com — 0.244
-- goldsaturn.com — 0.2378
-- goldaxisfx.com — 0.2349
-- goldspatial.com — 0.2333
-- goldarsport.com — 0.2331
-- goldhaptic.com — 0.2317
-- airmilishop.com — 0.2315
-- leineshop.com — 0.2271
-- goldendiggs.com — 0.2265
-- goldsegment.com — 0.2259
-- airvexstore.com — 0.2247
+- businesszug.com — 0.6345
+- alfbusiness.com — 0.5471
+- sbgbusiness.com — 0.5388
+- goldzf.com — 0.3272
+- goldcofee.com — 0.2947
+- goldzado.com — 0.2831
+- goldfrab.com — 0.2826
+- goldenpari.com — 0.2724
+- goldustrie.com — 0.2652
+- ainekoshop.com — 0.2635
+- goldnetlaw.com — 0.2592
+- goldenclic.com — 0.2579
+- goldleaftv.com — 0.2531
+- goldweblaw.com — 0.2501
+- goldminesol.com — 0.247
+- goldennafas.com — 0.247
+- goldbudlane.com — 0.2417
+- goldniletea.com — 0.2407
+- goldrushpak.com — 0.2375
+- busshoping.com — 0.2358
